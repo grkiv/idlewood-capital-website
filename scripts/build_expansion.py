@@ -184,9 +184,6 @@ def nav(prefix: str, active: str = "") -> str:
         ("strategy", "strategy.html", "Strategy"),
         ("investors", "investors.html", "Investors"),
         ("acquisitions", "acquisitions.html", "Acquisitions"),
-        ("leasing", "leasing.html", "Leasing"),
-        ("markets", "markets.html", "Markets"),
-        ("insights", "insights.html", "Insights"),
         ("about", "about.html", "About"),
         ("contact", "contact.html", "Contact"),
     ]
@@ -205,17 +202,17 @@ def nav(prefix: str, active: str = "") -> str:
                         </div>
                     </a>
                 </div>
-                <div class="hidden xl:flex items-center gap-5 text-sm">
+                <div class="hidden lg:flex items-center gap-5 text-sm">
                     {desktop}
                     <a href="{prefix}investor-portal.html" class="ml-1 px-3 py-1.5 text-xs font-semibold rounded-full border border-gold-500/40 text-gold-700 hover:bg-gold-500/10 transition-colors">Investor Portal</a>
                 </div>
-                <button id="mobile-menu-button" class="xl:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
+                <button id="mobile-menu-button" class="lg:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
                     <svg class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
                 </button>
             </div>
-            <div id="mobile-menu" class="hidden xl:hidden pb-4">
+            <div id="mobile-menu" class="hidden lg:hidden pb-4">
                 <div class="flex flex-col space-y-3 text-sm">
                     {mobile}
                     <a href="{prefix}investor-portal.html" class="mt-2 px-4 py-2 text-center text-sm font-semibold rounded-full border border-gold-500/40 text-gold-700">Investor Portal</a>
@@ -236,9 +233,8 @@ def footer(prefix: str) -> str:
                     <ul class="space-y-2 text-sm text-gray-300">
                         <li><a class="hover:text-gold-500" href="{prefix}portfolio.html">Portfolio</a></li>
                         <li><a class="hover:text-gold-500" href="{prefix}strategy.html">Strategy</a></li>
-                        <li><a class="hover:text-gold-500" href="{prefix}markets.html">Markets</a></li>
-                        <li><a class="hover:text-gold-500" href="{prefix}insights.html">Insights</a></li>
                         <li><a class="hover:text-gold-500" href="{prefix}news.html">News</a></li>
+                        <li><a class="hover:text-gold-500" href="{prefix}leasing.html">Leasing</a></li>
                     </ul>
                 </div>
                 <div>

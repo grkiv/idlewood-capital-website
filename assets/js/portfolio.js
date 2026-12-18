@@ -19,8 +19,8 @@
       image: "assets/images/news/noda-davidson-rendering.webp",
       summary: "Adaptive reuse of a NoDa warehouse into multitenant retail near the LYNX Blue Line.",
       acquired: "2026-08",
-      lat: 35.248,
-      lng: -80.806,
+      lat: 35.2485,
+      lng: -80.8058,
       mx: 38,
       my: 42,
     },
@@ -37,8 +37,8 @@
       image: "assets/images/portfolio/south-union.jpg",
       summary: "Food Lion-anchored neighborhood center with a planned facade renovation.",
       acquired: "2026-07",
-      lat: 35.409,
-      lng: -80.58,
+      lat: 35.4089,
+      lng: -80.5812,
       mx: 48,
       my: 36,
     },
@@ -55,8 +55,8 @@
       image: "assets/images/portfolio/lawyers-square.jpg",
       summary: "Anchored neighborhood retail center with 14 tenants in Mint Hill.",
       acquired: "2026-02",
-      lat: 35.18,
-      lng: -80.65,
+      lat: 35.1796,
+      lng: -80.6473,
       mx: 52,
       my: 48,
     },
@@ -73,8 +73,8 @@
       image: "assets/images/portfolio/8910-south-tryon.jpg",
       summary: "Neighborhood strip retail in Charlotte's Steele Creek area.",
       acquired: "2026-02",
-      lat: 35.14,
-      lng: -80.92,
+      lat: 35.1392,
+      lng: -80.9215,
       mx: 28,
       my: 52,
     },
@@ -91,8 +91,8 @@
       image: "assets/images/portfolio/derita-plaza.jpg",
       summary: "Neighborhood strip assembled along W Sugar Creek Road near future rail.",
       acquired: "2025-07",
-      lat: 35.28,
-      lng: -80.8,
+      lat: 35.2794,
+      lng: -80.7981,
       mx: 36,
       my: 38,
     },
@@ -109,8 +109,8 @@
       image: "assets/images/portfolio/2710-gervais.jpg",
       summary: "Neighborhood retail redevelopment on Columbia's Gervais Street corridor.",
       acquired: "2024-01",
-      lat: 34.0,
-      lng: -81.0,
+      lat: 34.0007,
+      lng: -81.0012,
       mx: 62,
       my: 78,
     },
@@ -127,8 +127,8 @@
       image: "assets/images/portfolio/noda-tryon-land.jpg",
       summary: "Covered land assemblage in NoDa near the LYNX Blue Line Extension.",
       acquired: "2022-05",
-      lat: 35.246,
-      lng: -80.81,
+      lat: 35.2462,
+      lng: -80.8104,
       mx: 34,
       my: 40,
     },
@@ -145,8 +145,8 @@
       image: "assets/images/portfolio/monroe-road.jpg",
       summary: "Two-phase neighborhood retail redevelopment in Oakhurst.",
       acquired: "2020-09",
-      lat: 35.2,
-      lng: -80.78,
+      lat: 35.2018,
+      lng: -80.7824,
       mx: 42,
       my: 46,
     },
@@ -163,8 +163,8 @@
       image: "assets/images/portfolio/city-green.jpg",
       summary: "CBD retail condo near Spectrum Center in Uptown Charlotte.",
       acquired: "2016-12",
-      lat: 35.227,
-      lng: -80.843,
+      lat: 35.2271,
+      lng: -80.8431,
       mx: 32,
       my: 44,
     },
@@ -181,8 +181,8 @@
       image: "assets/images/portfolio/central-ave/card.jpg",
       summary: "Commercial redevelopment site in Plaza Midwood.",
       acquired: "2016-01",
-      lat: 35.22,
-      lng: -80.8,
+      lat: 35.2204,
+      lng: -80.8042,
       mx: 40,
       my: 45,
     },
@@ -199,8 +199,8 @@
       image: "assets/images/portfolio/2422-sugar-creek.jpg",
       summary: "Former print shop converted to retail shell and leased to a credit medical tenant.",
       acquired: "2019-09",
-      lat: 35.275,
-      lng: -80.795,
+      lat: 35.2741,
+      lng: -80.7948,
       mx: 37,
       my: 39,
     },
@@ -315,14 +315,19 @@
     }
 
     function syncMap(list) {
-      if (!mapSvg) return;
-      var slugs = {};
+      var slugSet = {};
       list.forEach(function (p) {
-        slugs[p.slug] = true;
+        slugSet[p.slug] = true;
       });
+      if (window.IdlewoodMap && typeof window.IdlewoodMap.filter === "function") {
+        window.IdlewoodMap.filter(function (p) {
+          return !!slugSet[p.slug];
+        });
+      }
+      if (!mapSvg) return;
       qsa("[data-map-marker]", mapSvg).forEach(function (m) {
         var slug = m.getAttribute("data-map-marker");
-        var on = !!slugs[slug];
+        var on = !!slugSet[slug];
         m.style.opacity = on ? "1" : "0.2";
         m.style.pointerEvents = on ? "auto" : "none";
       });

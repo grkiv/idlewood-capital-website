@@ -43,7 +43,7 @@
     
 </head>
 <body class="bg-white text-gray-900 font-sans">
-    <nav class="site-nav fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-b border-gray-200 z-50">
+<nav class="site-nav fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-b border-gray-200 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <div class="flex items-center min-w-0">
@@ -55,33 +55,27 @@
                         </div>
                     </a>
                 </div>
-                <div class="hidden xl:flex items-center gap-5 text-sm">
+                <div class="hidden lg:flex items-center gap-5 text-sm">
                     <a href="portfolio.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
                     <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
                     <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
                     <a href="acquisitions.html" class="text-gold-500 font-medium">Acquisitions</a>
-                    <a href="leasing.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Leasing</a>
-                    <a href="markets.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Markets</a>
-                    <a href="insights.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Insights</a>
                     <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
                     <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
                     <a href="investor-portal.html" class="ml-1 px-3 py-1.5 text-xs font-semibold rounded-full border border-gold-500/40 text-gold-700 hover:bg-gold-500/10 transition-colors">Investor Portal</a>
                 </div>
-                <button id="mobile-menu-button" class="xl:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
+                <button id="mobile-menu-button" class="lg:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
                     <svg class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
                 </button>
             </div>
-            <div id="mobile-menu" class="hidden xl:hidden pb-4">
+            <div id="mobile-menu" class="hidden lg:hidden pb-4">
                 <div class="flex flex-col space-y-3 text-sm">
                     <a href="portfolio.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
                     <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
                     <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
                     <a href="acquisitions.html" class="text-gold-500 font-medium">Acquisitions</a>
-                    <a href="leasing.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Leasing</a>
-                    <a href="markets.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Markets</a>
-                    <a href="insights.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Insights</a>
                     <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
                     <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
                     <a href="investor-portal.html" class="mt-2 px-4 py-2 text-center text-sm font-semibold rounded-full border border-gold-500/40 text-gold-700">Investor Portal</a>
@@ -98,22 +92,31 @@
         </div>
     </section>
 
+    <section class="py-8 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap gap-4">
+            <a href="assets/docs/idlewood-capital-acquisition-criteria.pdf" download class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold shadow-sm hover:from-gold-600 hover:to-gold-700">Download 1-Page Broker Buy Box (PDF)</a>
+            <a href="#deal-fit" class="inline-flex items-center px-6 py-3 border border-gray-300 font-semibold text-gray-800">Does Your Deal Fit?</a>
+        </div>
+    </section>
+
     <section class="py-16 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div data-reveal>
-                    <h2 class="font-display text-3xl font-bold text-gray-900 mb-6">Buy Box</h2>
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                        <h2 class="font-display text-3xl font-bold text-gray-900">Buy Box</h2>
+                        <a href="assets/docs/idlewood-capital-acquisition-criteria.pdf" download class="text-sm font-semibold text-gold-600 hover:text-gold-700">Download PDF →</a>
+                    </div>
                     <dl class="space-y-4 text-sm">
-                        <div><dt class="font-semibold text-gold-700">Property Type</dt><dd class="text-gray-700 mt-1">Multi-tenant neighborhood, community, and strip retail centers</dd></div>
-                        <div><dt class="font-semibold text-gold-700">Size</dt><dd class="text-gray-700 mt-1">10,000+ SF</dd></div>
-                        <div><dt class="font-semibold text-gold-700">Price</dt><dd class="text-gray-700 mt-1">Up to $30,000,000</dd></div>
-                        <div><dt class="font-semibold text-gold-700">Strategy</dt><dd class="text-gray-700 mt-1">Value-Add, Redevelopment, and Core-Plus</dd></div>
-                        <div><dt class="font-semibold text-gold-700">Geography</dt><dd class="text-gray-700 mt-1">Core Southeast: NC, SC, VA, GA, and TN. Broader Sunbelt: FL and TX.</dd></div>
-                        <div><dt class="font-semibold text-gold-700">Exclusions</dt><dd class="text-gray-700 mt-1">Malls, typical single-tenant net lease, standalone office, industrial, and multifamily</dd></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 border-b border-gray-100 pb-4"><dt class="font-semibold text-gold-700">Property Type</dt><dd class="sm:col-span-2 text-gray-700">Multi-tenant neighborhood, community, and strip retail centers</dd></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 border-b border-gray-100 pb-4"><dt class="font-semibold text-gold-700">Size</dt><dd class="sm:col-span-2 text-gray-700">10,000+ SF</dd></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 border-b border-gray-100 pb-4"><dt class="font-semibold text-gold-700">Price</dt><dd class="sm:col-span-2 text-gray-700">Up to $30,000,000</dd></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 border-b border-gray-100 pb-4"><dt class="font-semibold text-gold-700">Strategy</dt><dd class="sm:col-span-2 text-gray-700">Value-Add, Redevelopment, and Core-Plus</dd></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 border-b border-gray-100 pb-4"><dt class="font-semibold text-gold-700">Geography</dt><dd class="sm:col-span-2 text-gray-700">Core Southeast: NC, SC, VA, GA, and TN. Broader Sunbelt: FL and TX.</dd></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2"><dt class="font-semibold text-gold-700">Exclusions</dt><dd class="sm:col-span-2 text-gray-700">Malls, typical single-tenant net lease, standalone office, industrial, and multifamily</dd></div>
                     </dl>
-                    <a href="acquisitions-criteria.html" class="inline-block mt-8 text-gold-600 font-semibold hover:text-gold-700">Printable criteria tear sheet →</a>
                 </div>
-                <div data-reveal>
+                <div>
 <svg viewBox="0 0 640 360" class="w-full h-auto" role="img" aria-label="Southeast and Sunbelt target states map">
   <rect width="640" height="360" fill="#f8fafc"/>
   <!-- Core Southeast -->
@@ -140,13 +143,12 @@
         </div>
     </section>
 
-    <section class="py-16 bg-gray-50">
+    <section id="deal-fit" class="py-16 bg-gray-50">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="font-display text-3xl font-bold text-gray-900 mb-3">Does Your Deal Fit?</h2>
             <p class="text-gray-600 mb-8">Quick-check for brokers and sellers. Every opportunity still receives a personal principal review.</p>
             <form data-deal-fit data-deal-fit-form="#deal-submission-form" class="bg-white border border-gray-200 p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                    <label class="block text-sm font-medium mb-1">Property type</label>
+                <div><label class="block text-sm font-medium mb-1">Property type</label>
                     <select name="fitType" required class="w-full border border-gray-300 px-3 py-2">
                         <option value="neighborhood">Neighborhood retail</option>
                         <option value="community">Community retail</option>
@@ -156,32 +158,14 @@
                         <option value="office">Standalone office</option>
                         <option value="industrial">Industrial</option>
                         <option value="multifamily">Multifamily</option>
-                    </select>
-                </div>
-                <div>
-                    <label class="block text-sm font-medium mb-1">Size (SF)</label>
-                    <input name="fitSf" type="number" min="0" required class="w-full border border-gray-300 px-3 py-2" placeholder="e.g. 25000">
-                </div>
-                <div>
-                    <label class="block text-sm font-medium mb-1">State</label>
+                    </select></div>
+                <div><label class="block text-sm font-medium mb-1">Size (SF)</label><input name="fitSf" type="number" min="0" required class="w-full border border-gray-300 px-3 py-2"></div>
+                <div><label class="block text-sm font-medium mb-1">State</label>
                     <select name="fitState" required class="w-full border border-gray-300 px-3 py-2">
-                        <option value="NC">North Carolina</option>
-                        <option value="SC">South Carolina</option>
-                        <option value="VA">Virginia</option>
-                        <option value="GA">Georgia</option>
-                        <option value="TN">Tennessee</option>
-                        <option value="FL">Florida</option>
-                        <option value="TX">Texas</option>
-                        <option value="OTHER">Other</option>
-                    </select>
-                </div>
-                <div>
-                    <label class="block text-sm font-medium mb-1">Indicative price (optional)</label>
-                    <input name="fitPrice" type="text" class="w-full border border-gray-300 px-3 py-2" placeholder="e.g. 12500000">
-                </div>
-                <div class="sm:col-span-2">
-                    <button type="submit" class="px-6 py-3 bg-gray-900 text-white font-semibold hover:bg-gray-800">Check Fit</button>
-                </div>
+                        <option value="NC">North Carolina</option><option value="SC">South Carolina</option><option value="VA">Virginia</option><option value="GA">Georgia</option><option value="TN">Tennessee</option><option value="FL">Florida</option><option value="TX">Texas</option><option value="OTHER">Other</option>
+                    </select></div>
+                <div><label class="block text-sm font-medium mb-1">Indicative price (optional)</label><input name="fitPrice" type="text" class="w-full border border-gray-300 px-3 py-2"></div>
+                <div class="sm:col-span-2"><button type="submit" class="px-6 py-3 bg-gray-900 text-white font-semibold">Check Fit</button></div>
                 <div class="sm:col-span-2" data-deal-fit-result hidden></div>
             </form>
         </div>
@@ -189,28 +173,25 @@
 
     <section class="py-16 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="font-display text-3xl font-bold text-gray-900 mb-10 text-center">How We Work With Brokers &amp; Sellers</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="text-center p-6"><p class="text-gold-600 font-display text-4xl font-bold">1</p><h3 class="mt-3 font-semibold text-gray-900">Share the Opportunity</h3><p class="mt-2 text-sm text-gray-600">Send a brief package or use the deal submission form below.</p></div>
-                <div class="text-center p-6"><p class="text-gold-600 font-display text-4xl font-bold">2</p><h3 class="mt-3 font-semibold text-gray-900">Principal Review</h3><p class="mt-2 text-sm text-gray-600">Direct review by Idlewood principals — no investment-committee layers between you and the decision-makers.</p></div>
-                <div class="text-center p-6"><p class="text-gold-600 font-display text-4xl font-bold">3</p><h3 class="mt-3 font-semibold text-gray-900">Clear Next Steps</h3><p class="mt-2 text-sm text-gray-600">We follow up with interest, clarifying questions, or a polite pass.</p></div>
+            <h2 class="font-display text-3xl font-bold text-center mb-10">How We Work With Brokers &amp; Sellers</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div><p class="text-gold-600 font-display text-4xl font-bold">1</p><h3 class="mt-3 font-semibold">Share the Opportunity</h3><p class="mt-2 text-sm text-gray-600">Send a brief package or use the form below.</p></div>
+                <div><p class="text-gold-600 font-display text-4xl font-bold">2</p><h3 class="mt-3 font-semibold">Principal Review</h3><p class="mt-2 text-sm text-gray-600">Direct review by Idlewood principals — no investment-committee layers.</p></div>
+                <div><p class="text-gold-600 font-display text-4xl font-bold">3</p><h3 class="mt-3 font-semibold">Clear Next Steps</h3><p class="mt-2 text-sm text-gray-600">Interest, clarifying questions, or a polite pass.</p></div>
             </div>
         </div>
     </section>
 
     <section class="py-12 bg-gray-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-6">
-            <div>
-                <h2 class="font-display text-2xl font-bold">Off-Market Seller Callout</h2>
-                <p class="mt-2 text-gray-300 max-w-2xl">Selling a neighborhood retail center quietly? We welcome confidential conversations with owners and their advisors.</p>
-            </div>
+            <div><h2 class="font-display text-2xl font-bold">Off-Market Seller Callout</h2><p class="mt-2 text-gray-300 max-w-2xl">Selling a neighborhood retail center quietly? We welcome confidential conversations with owners and their advisors.</p></div>
             <a href="#deal-submission-form" class="px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 font-semibold">Start a Conversation</a>
         </div>
     </section>
 
     <section class="py-16 bg-gray-50">
         <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="font-display text-3xl font-bold text-gray-900 mb-6">Deal Submission</h2>
+            <h2 class="font-display text-3xl font-bold mb-6">Deal Submission</h2>
             <form id="deal-submission-form" data-contact-form class="bg-white border border-gray-200 p-6 sm:p-8" action="/api/contact" method="post">
                 
                 <input type="hidden" name="inquiryType" value="Property Acquisition Opportunity">
@@ -233,22 +214,10 @@
                 </div>
                 
                 <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1">Company</label>
-                        <input data-pack="Company" class="w-full border border-gray-300 px-3 py-2" type="text">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1">Property address</label>
-                        <input data-pack="Property address" class="w-full border border-gray-300 px-3 py-2" type="text">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1">Size (SF)</label>
-                        <input data-pack="Size (SF)" class="w-full border border-gray-300 px-3 py-2" type="text">
-                    </div>
-                    <div>
-                        <label class="block text-sm font-medium text-gray-700 mb-1">Asking price (optional)</label>
-                        <input data-pack="Asking price" class="w-full border border-gray-300 px-3 py-2" type="text">
-                    </div>
+                    <div><label class="block text-sm font-medium mb-1">Company</label><input data-pack="Company" class="w-full border border-gray-300 px-3 py-2" type="text"></div>
+                    <div><label class="block text-sm font-medium mb-1">Property address</label><input data-pack="Property address" class="w-full border border-gray-300 px-3 py-2" type="text"></div>
+                    <div><label class="block text-sm font-medium mb-1">Size (SF)</label><input data-pack="Size (SF)" class="w-full border border-gray-300 px-3 py-2" type="text"></div>
+                    <div><label class="block text-sm font-medium mb-1">Asking price (optional)</label><input data-pack="Asking price" class="w-full border border-gray-300 px-3 py-2" type="text"></div>
                 </div>
                 <div class="mt-4">
                     <label class="block text-sm font-medium text-gray-700 mb-1" for="message">Message *</label>
@@ -270,9 +239,8 @@
                     <ul class="space-y-2 text-sm text-gray-300">
                         <li><a class="hover:text-gold-500" href="portfolio.html">Portfolio</a></li>
                         <li><a class="hover:text-gold-500" href="strategy.html">Strategy</a></li>
-                        <li><a class="hover:text-gold-500" href="markets.html">Markets</a></li>
-                        <li><a class="hover:text-gold-500" href="insights.html">Insights</a></li>
                         <li><a class="hover:text-gold-500" href="news.html">News</a></li>
+                        <li><a class="hover:text-gold-500" href="leasing.html">Leasing</a></li>
                     </ul>
                 </div>
                 <div>

@@ -41,9 +41,12 @@
     <script defer src="/_vercel/insights/script.js"></script>
     <script defer src="/_vercel/speed-insights/script.js"></script>
     
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
 </head>
 <body class="bg-white text-gray-900 font-sans">
-    <nav class="site-nav fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-b border-gray-200 z-50">
+<nav class="site-nav fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-b border-gray-200 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <div class="flex items-center min-w-0">
@@ -55,33 +58,27 @@
                         </div>
                     </a>
                 </div>
-                <div class="hidden xl:flex items-center gap-5 text-sm">
+                <div class="hidden lg:flex items-center gap-5 text-sm">
                     <a href="portfolio.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
                     <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
                     <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
                     <a href="acquisitions.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Acquisitions</a>
-                    <a href="leasing.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Leasing</a>
-                    <a href="markets.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Markets</a>
-                    <a href="insights.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Insights</a>
                     <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
                     <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
                     <a href="investor-portal.html" class="ml-1 px-3 py-1.5 text-xs font-semibold rounded-full border border-gold-500/40 text-gold-700 hover:bg-gold-500/10 transition-colors">Investor Portal</a>
                 </div>
-                <button id="mobile-menu-button" class="xl:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
+                <button id="mobile-menu-button" class="lg:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
                     <svg class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
                 </button>
             </div>
-            <div id="mobile-menu" class="hidden xl:hidden pb-4">
+            <div id="mobile-menu" class="hidden lg:hidden pb-4">
                 <div class="flex flex-col space-y-3 text-sm">
                     <a href="portfolio.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
                     <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
                     <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
                     <a href="acquisitions.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Acquisitions</a>
-                    <a href="leasing.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Leasing</a>
-                    <a href="markets.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Markets</a>
-                    <a href="insights.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Insights</a>
                     <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
                     <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
                     <a href="investor-portal.html" class="mt-2 px-4 py-2 text-center text-sm font-semibold rounded-full border border-gold-500/40 text-gold-700">Investor Portal</a>
@@ -90,303 +87,227 @@
         </div>
     </nav>
 
-    <section class="page-hero min-h-[88vh] flex items-center pt-24 pb-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-            <div class="max-w-4xl" data-reveal>
-                <img src="assets/images/logo.svg" alt="Idlewood Capital" class="h-16 w-auto mb-8 brightness-0 invert opacity-90">
-                <p class="text-gold-500 text-sm font-semibold tracking-[0.2em] uppercase mb-4">Idlewood Capital</p>
-                <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight">
-                    Relationship-driven retail investing in the Carolinas.
-                </h1>
-                <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-2xl leading-relaxed">
-                    We own and manage neighborhood, community, and strip retail across the Carolinas and Southeast.
-                </p>
-                <div class="mt-10 flex flex-wrap gap-4">
-                    <a href="portfolio.html" class="inline-flex px-7 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold hover:from-gold-600 hover:to-gold-700 transition-all">View Portfolio</a>
-                    <a href="investors.html" class="inline-flex px-7 py-3 border border-white/30 text-white font-semibold hover:border-gold-500 hover:text-gold-500 transition-all">Partner With Us</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="page-hero min-h-[88vh] flex items-center pt-24 pb-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+    <div class="max-w-4xl" data-reveal>
+      <img src="assets/images/logo.svg" alt="Idlewood Capital" class="h-16 w-auto mb-8 brightness-0 invert opacity-90">
+      <p class="text-gold-500 text-sm font-semibold tracking-[0.2em] uppercase mb-4">Idlewood Capital</p>
+      <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight">Relationship-driven retail investing in the Carolinas.</h1>
+      <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-2xl leading-relaxed">We own and manage neighborhood, community, and strip retail across the Carolinas and Southeast.</p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="portfolio.html" class="inline-flex px-7 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold">View Portfolio</a>
+        <a href="investors.html" class="inline-flex px-7 py-3 border border-white/30 text-white font-semibold hover:border-gold-500 hover:text-gold-500">Partner With Us</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <section class="section-cream py-16 border-b border-gray-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
-                <a href="investors.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
-                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Equity</p>
-                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">For Equity Investors</h2>
-                    <p class="mt-3 text-sm text-gray-600">Connect with our team about Idlewood's Carolinas retail platform.</p>
-                </a>
-                <a href="acquisitions.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
-                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Acquisitions</p>
-                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">For Brokers &amp; Sellers</h2>
-                    <p class="mt-3 text-sm text-gray-600">Review our buy box and submit neighborhood retail opportunities.</p>
-                </a>
-                <a href="leasing.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
-                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Leasing</p>
-                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">For Retail Tenants</h2>
-                    <p class="mt-3 text-sm text-gray-600">Explore market-ready suites in Charlotte, Concord, and beyond.</p>
-                </a>
-                <a href="portfolio.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
-                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Portfolio</p>
-                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">Explore Portfolio</h2>
-                    <p class="mt-3 text-sm text-gray-600">Filter active assets, renovations, and completed work across the Carolinas.</p>
-                </a>
-            </div>
-        </div>
-    </section>
+<section class="section-cream py-16 border-b border-gray-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
+      <a href="investors.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500"><p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Equity</p><h2 class="font-display text-xl font-semibold group-hover:text-gold-600">For Equity Investors</h2><p class="mt-3 text-sm text-gray-600">Connect with our team about Idlewood's Carolinas retail platform.</p></a>
+      <a href="acquisitions.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500"><p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Acquisitions</p><h2 class="font-display text-xl font-semibold group-hover:text-gold-600">For Brokers &amp; Sellers</h2><p class="mt-3 text-sm text-gray-600">Review our buy box and submit neighborhood retail opportunities.</p></a>
+      <a href="leasing.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500"><p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Leasing</p><h2 class="font-display text-xl font-semibold group-hover:text-gold-600">For Retail Tenants</h2><p class="mt-3 text-sm text-gray-600">Inquire about availability across Idlewood centers.</p></a>
+      <a href="portfolio.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500"><p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Portfolio</p><h2 class="font-display text-xl font-semibold group-hover:text-gold-600">Explore Portfolio</h2><p class="mt-3 text-sm text-gray-600">Filter active assets, renovations, and completed work.</p></a>
+    </div>
+  </div>
+</section>
 
-    <section class="py-14 bg-gray-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center" data-reveal>
-                <div>
-                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">10</p>
-                    <p class="mt-2 text-sm text-gray-300">Active Properties</p>
-                </div>
-                <div>
-                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">220,000+</p>
-                    <p class="mt-2 text-sm text-gray-300">SF Owned Retail</p>
-                </div>
-                <div>
-                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">2</p>
-                    <p class="mt-2 text-sm text-gray-300">Carolinas Metros</p>
-                </div>
-                <div>
-                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">2016</p>
-                    <p class="mt-2 text-sm text-gray-300">Investing Since</p>
-                </div>
-            </div>
-            <p class="mt-8 text-xs text-gray-500 text-center max-w-3xl mx-auto">Portfolio Snapshot as of Q4 2026 platform materials. Active owned properties include nine retail building assets and one Plaza Midwood redevelopment site. Square footage shown as 220,000+ SF owned retail GLA.</p>
-        </div>
-    </section>
+<section class="py-14 bg-gray-900 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center" data-reveal>
+      <div><p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">10</p><p class="mt-2 text-sm text-gray-300">Active Properties</p></div>
+      <div><p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">220,000+</p><p class="mt-2 text-sm text-gray-300">SF Owned Retail</p></div>
+      <div><p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">2</p><p class="mt-2 text-sm text-gray-300">Carolinas Metros</p></div>
+      <div><p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">2016</p><p class="mt-2 text-sm text-gray-300">Investing Since</p></div>
+    </div>
+  </div>
+</section>
 
-    <section class="section-soft py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-12" data-reveal>
-                <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Two Strategies</p>
-                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Value-Add and Redevelopment</h2>
-                <p class="mt-4 text-lg text-gray-600">One asset class — multi-tenant neighborhood, community, and strip retail — executed through two complementary approaches.</p>
-            </div>
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8" data-reveal>
-                <div class="border-t-4 border-gold-500 bg-white p-8 shadow-sm">
-                    <h3 class="font-display text-2xl font-semibold text-gray-900">Value-Add</h3>
-                    <p class="mt-4 text-gray-700 leading-relaxed">Buy at a disciplined basis with stable in-place cash flow, then pursue mark-to-market leasing and operational upside through thoughtful repositioning.</p>
-                    <p class="mt-4 text-sm text-gray-500">Proof points: <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/monroe-road.html">Monroe Road</a>, <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/lawyers-square.html">Lawyer's Square</a>, and <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/8910-south-tryon.html">8910 South Tryon</a>.</p>
-                </div>
-                <div class="border-t-4 border-gray-900 bg-white p-8 shadow-sm">
-                    <h3 class="font-display text-2xl font-semibold text-gray-900">Redevelopment / Adaptive Reuse</h3>
-                    <p class="mt-4 text-gray-700 leading-relaxed">Redevelop and reposition existing properties — including adaptive reuse that converts buildings to retail — for stronger neighborhood centers.</p>
-                    <p class="mt-4 text-sm text-gray-500">Proof points: <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/south-union-shopping-center.html">South Union</a>, <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/2025-north-davidson.html">2025 North Davidson</a>, and <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/2710-gervais.html">2710 Gervais</a>.</p>
-                </div>
-            </div>
-            <p class="mt-8"><a href="strategy.html" class="text-gold-600 hover:text-gold-700 font-semibold">Read the investment playbook →</a></p>
-        </div>
-    </section>
+<section class="section-soft py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mb-12" data-reveal>
+      <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Two Strategies</p>
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Value-Add and Redevelopment</h2>
+      <p class="mt-4 text-lg text-gray-600">One asset class — multi-tenant neighborhood, community, and strip retail — executed through two complementary approaches.</p>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="border-t-4 border-gold-500 bg-white p-8 shadow-sm">
+        <h3 class="font-display text-2xl font-semibold">Value-Add</h3>
+        <p class="mt-4 text-gray-700 leading-relaxed">Buy at a disciplined basis with stable in-place cash flow, then pursue mark-to-market leasing and operational upside through thoughtful repositioning.</p>
+      </div>
+      <div class="border-t-4 border-gray-900 bg-white p-8 shadow-sm">
+        <h3 class="font-display text-2xl font-semibold">Redevelopment / Adaptive Reuse</h3>
+        <p class="mt-4 text-gray-700 leading-relaxed">Redevelop and reposition existing properties — including adaptive reuse that converts buildings to retail — for stronger neighborhood centers.</p>
+      </div>
+    </div>
+    <p class="mt-8"><a href="strategy.html" class="text-gold-600 font-semibold">Read the investment playbook →</a></p>
+  </div>
+</section>
 
-    <section class="py-20 bg-gray-50" data-compare-showcase>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mb-10" data-reveal>
-                <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Transformations</p>
-                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Before / After Showcase</h2>
-                <p class="mt-4 text-lg text-gray-600">Drag the slider to compare renovations and conceptual visions across the portfolio.</p>
-            </div>
-            <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Transformation properties">
-                <button type="button" data-compare-tab="gervais" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-gray-900 text-white">2710 Gervais</button>
-                <button type="button" data-compare-tab="monroe" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Monroe Road</button>
-                <button type="button" data-compare-tab="sugar" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-white text-gray-700">2422 Sugar Creek</button>
-                <button type="button" data-compare-tab="union" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-white text-gray-700">South Union</button>
-            </div>
-            
-            <div data-compare-panel="gervais" class="hidden">
-                <p class="text-sm font-semibold text-gray-700 mb-3">2710 Gervais Street — Columbia, SC</p>
-                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="2710 Gervais Street — Columbia, SC">
+<section class="py-20 bg-gray-50" data-compare-showcase>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mb-10" data-reveal>
+      <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Flagship Case Studies</p>
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Problem → Execution → Result</h2>
+      <p class="mt-4 text-lg text-gray-600">Interactive transformations with verified, public-safe outcomes.</p>
+    </div>
+    <div class="flex flex-wrap gap-2 mb-8" role="tablist">
+      <button type="button" data-compare-tab="gervais" class="px-4 py-2 text-sm font-semibold border bg-gray-900 text-white">2710 Gervais</button>
+      <button type="button" data-compare-tab="lawyers" class="px-4 py-2 text-sm font-semibold border bg-white text-gray-700">Lawyer's Square</button>
+      <button type="button" data-compare-tab="union" class="px-4 py-2 text-sm font-semibold border bg-white text-gray-700">South Union</button>
+      <button type="button" data-compare-tab="monroe" class="px-4 py-2 text-sm font-semibold border bg-white text-gray-700">Monroe Road</button>
+      <button type="button" data-compare-tab="sugar" class="px-4 py-2 text-sm font-semibold border bg-white text-gray-700">2422 Sugar Creek</button>
+    </div>
+    <div data-compare-panel="gervais" class="hidden">
+      
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="Before / After slider">
                     <img src="assets/images/portfolio/2710-gervais/after.jpg" alt="Renovated facade" width="1600" height="900">
-                    <div class="compare-after">
-                        <img src="assets/images/portfolio/2710-gervais/before.jpg" alt="Pre-renovation facade" width="1600" height="900">
-                    </div>
+                    <div class="compare-after"><img src="assets/images/portfolio/2710-gervais/before.jpg" alt="Pre-renovation" width="1600" height="900"></div>
                     <div class="compare-handle" aria-hidden="true"></div>
                     <span class="compare-label compare-label--before">Before</span>
                     <span class="compare-label compare-label--after">After</span>
                 </div>
-                
-            </div>
-            
-            <div data-compare-panel="monroe" class="hidden">
-                <p class="text-sm font-semibold text-gray-700 mb-3">Monroe Road — Charlotte, NC</p>
-                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="Monroe Road — Charlotte, NC">
-                    <img src="assets/images/portfolio/monroe-road/monroe-road-after.jpg" alt="After redevelopment" width="1600" height="900">
-                    <div class="compare-after">
-                        <img src="assets/images/portfolio/monroe-road/monroe-road-before.jpg" alt="Before redevelopment" width="1600" height="900">
-                    </div>
-                    <div class="compare-handle" aria-hidden="true"></div>
-                    <span class="compare-label compare-label--before">Before</span>
-                    <span class="compare-label compare-label--after">After</span>
+      
+                <div class="per-grid mt-6">
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Problem</h4><p class="text-sm text-gray-700 leading-relaxed">Aging neighborhood retail on Columbia's Gervais Street corridor needed a full base-building reset to compete as Class A space.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Execution</h4><p class="text-sm text-gray-700 leading-relaxed">2025–2026 renovation with new facade and storefronts, roof, patio, parking, sprinklers, and building systems; leasing with Trinity Partners.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Result</h4><p class="text-sm text-gray-700 leading-relaxed">Fully repositioned and 100% leased across Salons by JC, Melrose Market, and JetSet Pilates (coming soon).</p></div>
                 </div>
-                
-            </div>
-            
-            <div data-compare-panel="sugar" class="hidden">
-                <p class="text-sm font-semibold text-gray-700 mb-3">2422 W Sugar Creek — Completed</p>
-                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="2422 W Sugar Creek — Completed">
-                    <img src="assets/images/portfolio/2422-sugar-creek/2422-sugar-creek-after.jpg" alt="After conversion" width="1600" height="900">
-                    <div class="compare-after">
-                        <img src="assets/images/portfolio/2422-sugar-creek/2422-sugar-creek-before.jpg" alt="Before conversion" width="1600" height="900">
-                    </div>
-                    <div class="compare-handle" aria-hidden="true"></div>
-                    <span class="compare-label compare-label--before">Before</span>
-                    <span class="compare-label compare-label--after">After</span>
+      <p class="mt-4"><a class="text-gold-600 font-semibold" href="portfolio/2710-gervais.html">View property →</a></p>
+    </div>
+    <div data-compare-panel="lawyers" class="hidden">
+      <img src="assets/images/portfolio/lawyers-square.jpg" alt="Lawyer's Square" class="w-full max-h-[420px] object-cover rounded-xl shadow-md">
+      
+                <div class="per-grid mt-6">
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Problem</h4><p class="text-sm text-gray-700 leading-relaxed">Mint Hill needed a well-located anchored neighborhood center under stable ownership.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Execution</h4><p class="text-sm text-gray-700 leading-relaxed">Acquired February 2026 as a 54,225 SF anchored retail center with a curated 14-tenant lineup.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Result</h4><p class="text-sm text-gray-700 leading-relaxed">Active and 100% occupied — a stabilized Carolinas hold in Idlewood's portfolio.</p></div>
                 </div>
-                
-            </div>
-            
-            <div data-compare-panel="union" class="hidden">
-                <p class="text-sm font-semibold text-gray-700 mb-3">South Union Shopping Center — Concord, NC</p>
-                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="South Union Shopping Center — Concord, NC">
+      <p class="mt-4"><a class="text-gold-600 font-semibold" href="portfolio/lawyers-square.html">View property →</a></p>
+    </div>
+    <div data-compare-panel="union" class="hidden">
+      
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="Today / Vision slider">
                     <img src="assets/images/news/south-union-1.jpg" alt="Conceptual rendering" width="1600" height="900">
-                    <div class="compare-after">
-                        <img src="assets/images/portfolio/south-union-shopping-center/south-union-today-aerial.jpg" alt="Today aerial" width="1600" height="900">
-                    </div>
+                    <div class="compare-after"><img src="assets/images/portfolio/south-union-shopping-center/south-union-today-aerial.jpg" alt="Today aerial" width="1600" height="900"></div>
                     <div class="compare-handle" aria-hidden="true"></div>
                     <span class="compare-label compare-label--before">Today</span>
                     <span class="compare-label compare-label--after">Vision</span>
                 </div>
-                <p class="mt-3 text-sm text-gray-500 text-center">Conceptual rendering of the planned facade renovation.</p>
-            </div>
-            <p class="mt-6 text-xs text-gray-500">Track record includes investments made by George Kornegay through Kornegay Capital (2016–2024), prior to Idlewood's formation.</p>
-        </div>
-    </section>
+      <p class="mt-3 text-sm text-gray-500 text-center">Conceptual rendering of the planned facade renovation.</p>
+      
+                <div class="per-grid mt-6">
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Problem</h4><p class="text-sm text-gray-700 leading-relaxed">Food Lion-anchored Concord center required a complete facade renovation while keeping the grocer open.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Execution</h4><p class="text-sm text-gray-700 leading-relaxed">July 2026 joint venture with Morgan Company; facade refresh designed by Little Diversified Architectural Consulting; construction expected Q1 2027.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Result</h4><p class="text-sm text-gray-700 leading-relaxed">Active redevelopment underway with Food Lion remaining open through construction.</p></div>
+                </div>
+      <p class="mt-4"><a class="text-gold-600 font-semibold" href="portfolio/south-union-shopping-center.html">View property →</a></p>
+    </div>
+    <div data-compare-panel="monroe" class="hidden">
+      
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="Before / After slider">
+                    <img src="assets/images/portfolio/monroe-road/monroe-road-after.jpg" alt="After" width="1600" height="900">
+                    <div class="compare-after"><img src="assets/images/portfolio/monroe-road/monroe-road-before.jpg" alt="Before" width="1600" height="900"></div>
+                    <div class="compare-handle" aria-hidden="true"></div>
+                    <span class="compare-label compare-label--before">Before</span>
+                    <span class="compare-label compare-label--after">After</span>
+                </div>
+      
+                <div class="per-grid mt-6">
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Problem</h4><p class="text-sm text-gray-700 leading-relaxed">Oakhurst neighborhood retail needed a two-phase redevelopment to modernize the center.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Execution</h4><p class="text-sm text-gray-700 leading-relaxed">Acquired September 2020; completed multi-phase renovation and leasing into a six-tenant lineup.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Result</h4><p class="text-sm text-gray-700 leading-relaxed">Active and 100% occupied neighborhood retail on Monroe Road.</p></div>
+                </div>
+      <p class="mt-4 text-xs text-gray-500">Track record includes investments made by George Kornegay through Kornegay Capital (2016–2024), prior to Idlewood's formation.</p>
+      <p class="mt-2"><a class="text-gold-600 font-semibold" href="portfolio/monroe-road.html">View property →</a></p>
+    </div>
+    <div data-compare-panel="sugar" class="hidden">
+      
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="Before / After slider">
+                    <img src="assets/images/portfolio/2422-sugar-creek/2422-sugar-creek-after.jpg" alt="After" width="1600" height="900">
+                    <div class="compare-after"><img src="assets/images/portfolio/2422-sugar-creek/2422-sugar-creek-before.jpg" alt="Before" width="1600" height="900"></div>
+                    <div class="compare-handle" aria-hidden="true"></div>
+                    <span class="compare-label compare-label--before">Before</span>
+                    <span class="compare-label compare-label--after">After</span>
+                </div>
+      
+                <div class="per-grid mt-6">
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Problem</h4><p class="text-sm text-gray-700 leading-relaxed">A 6,000 SF former print shop in Derita was obsolete for modern neighborhood retail use.</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Execution</h4><p class="text-sm text-gray-700 leading-relaxed">Converted to a retail shell and leased to a credit medical tenant (Wellpath Community Care).</p></div>
+                  <div class="per-card border border-gray-200 p-5 bg-white"><h4>Result</h4><p class="text-sm text-gray-700 leading-relaxed">Completed exit — sold December 2021.</p></div>
+                </div>
+      <p class="mt-4 text-xs text-gray-500">Track record includes investments made by George Kornegay through Kornegay Capital (2016–2024), prior to Idlewood's formation.</p>
+      <p class="mt-2"><a class="text-gold-600 font-semibold" href="portfolio/2422-sugar-creek.html">View property →</a></p>
+    </div>
+  </div>
+</section>
 
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-wrap items-end justify-between gap-4 mb-10" data-reveal>
-                <div>
-                    <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Featured Portfolio</p>
-                    <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Recent Carolinas Assets</h2>
-                </div>
-                <a href="portfolio.html" class="text-gold-600 hover:text-gold-700 font-semibold">Explore all properties →</a>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
-                <a href="portfolio/2025-north-davidson.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
-                    <img src="assets/images/news/noda-davidson-rendering.webp" alt="2025 North Davidson" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Charlotte · NoDa</p><h3 class="mt-1 font-display text-lg font-semibold">2025 North Davidson</h3><p class="mt-2 text-xs text-gray-500">Under Renovation</p></div>
-                </a>
-                <a href="portfolio/south-union-shopping-center.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
-                    <img src="assets/images/portfolio/south-union.jpg" alt="South Union Shopping Center" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Concord</p><h3 class="mt-1 font-display text-lg font-semibold">South Union Shopping Center</h3><p class="mt-2 text-xs text-gray-500">Under Renovation</p></div>
-                </a>
-                <a href="portfolio/lawyers-square.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
-                    <img src="assets/images/portfolio/lawyers-square.jpg" alt="Lawyer's Square" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Mint Hill</p><h3 class="mt-1 font-display text-lg font-semibold">Lawyer's Square</h3><p class="mt-2 text-xs text-gray-500">Active · 100% Occupied</p></div>
-                </a>
-                <a href="portfolio/2710-gervais.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
-                    <img src="assets/images/portfolio/2710-gervais.jpg" alt="2710 Gervais" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Columbia, SC</p><h3 class="mt-1 font-display text-lg font-semibold">2710 Gervais Street</h3><p class="mt-2 text-xs text-gray-500">Active · 100% Leased</p></div>
-                </a>
-            </div>
-        </div>
-    </section>
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+      <div><p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Featured Portfolio</p><h2 class="font-display text-3xl md:text-4xl font-bold">Recent Carolinas Assets</h2></div>
+      <div class="flex gap-4 text-sm font-semibold"><a href="portfolio.html" class="text-gold-600">Explore all properties →</a><a href="leasing.html" class="text-gray-500 hover:text-gold-600">Leasing</a></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <a href="portfolio/2025-north-davidson.html" class="block border border-gray-100 overflow-hidden hover:border-gold-500"><img src="assets/images/news/noda-davidson-rendering.webp" class="h-48 w-full object-cover" loading="lazy" alt="2025 North Davidson"><div class="p-5"><p class="text-xs text-gold-600 font-semibold">Charlotte · NoDa</p><h3 class="mt-1 font-display text-lg font-semibold">2025 North Davidson</h3></div></a>
+      <a href="portfolio/south-union-shopping-center.html" class="block border border-gray-100 overflow-hidden hover:border-gold-500"><img src="assets/images/portfolio/south-union.jpg" class="h-48 w-full object-cover" loading="lazy" alt="South Union"><div class="p-5"><p class="text-xs text-gold-600 font-semibold">Concord</p><h3 class="mt-1 font-display text-lg font-semibold">South Union Shopping Center</h3></div></a>
+      <a href="portfolio/lawyers-square.html" class="block border border-gray-100 overflow-hidden hover:border-gold-500"><img src="assets/images/portfolio/lawyers-square.jpg" class="h-48 w-full object-cover" loading="lazy" alt="Lawyer's Square"><div class="p-5"><p class="text-xs text-gold-600 font-semibold">Mint Hill</p><h3 class="mt-1 font-display text-lg font-semibold">Lawyer's Square</h3></div></a>
+      <a href="portfolio/2710-gervais.html" class="block border border-gray-100 overflow-hidden hover:border-gold-500"><img src="assets/images/portfolio/2710-gervais.jpg" class="h-48 w-full object-cover" loading="lazy" alt="2710 Gervais"><div class="p-5"><p class="text-xs text-gold-600 font-semibold">Columbia, SC</p><h3 class="mt-1 font-display text-lg font-semibold">2710 Gervais Street</h3></div></a>
+    </div>
+  </div>
+</section>
 
-    <section class="py-16 bg-gray-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-wrap items-end justify-between gap-4 mb-8" data-reveal>
-                <div>
-                    <p class="text-gold-500 text-sm font-semibold tracking-wider uppercase mb-2">Market Context</p>
-                    <h2 class="font-display text-3xl font-bold">Carolinas Market Snapshot · Q3 2026</h2>
-                </div>
-                <a href="markets.html" class="text-gold-500 hover:text-gold-600 text-sm font-semibold">Markets guide →</a>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-reveal>
-                <div class="border border-white/10 p-6">
-                    <p class="text-3xl font-display font-bold text-gold-500">3.3%</p>
-                    <p class="mt-2 text-sm text-gray-300">Charlotte MSA retail vacancy</p>
-                    <p class="mt-3 text-xs text-gray-500">Matthews · Q3 2026 · avg asking rent $27.18/SF · avg cap rate 6.87%</p>
-                </div>
-                <div class="border border-white/10 p-6">
-                    <p class="text-3xl font-display font-bold text-gold-500">4.8%</p>
-                    <p class="mt-2 text-sm text-gray-300">U.S. retail availability</p>
-                    <p class="mt-3 text-xs text-gray-500">CBRE · Q3 2026 · 9.6M SF positive net absorption</p>
-                </div>
-                <div class="border border-white/10 p-6">
-                    <p class="text-3xl font-display font-bold text-gold-500">60%</p>
-                    <p class="mt-2 text-sm text-gray-300">Southeast multi-tenant volume from private buyers</p>
-                    <p class="mt-3 text-xs text-gray-500">Northmarq · Q3 2026 · vs. 8% for REITs</p>
-                </div>
-            </div>
-            <p class="mt-6 text-xs text-gray-500">Sources linked on our <a class="text-gold-500 hover:underline" href="insights.html">Insights</a> pages. Market statistics are third-party context only and are not Idlewood asset metrics.</p>
-        </div>
-    </section>
+<section class="py-16 bg-gray-900 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <p class="text-gold-500 text-sm font-semibold tracking-wider uppercase mb-2">Market Context · Q3 2026</p>
+    <h2 class="font-display text-3xl font-bold mb-8">Carolinas &amp; Southeast Tailwinds</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="border border-white/10 p-6"><p class="text-3xl font-display font-bold text-gold-500">3.3%</p><p class="mt-2 text-sm text-gray-300">Charlotte MSA retail vacancy</p><p class="mt-3 text-xs text-gray-500">Matthews Q3 2026 · $27.18/SF asking · 6.87% avg cap rate</p></div>
+      <div class="border border-white/10 p-6"><p class="text-3xl font-display font-bold text-gold-500">4.8%</p><p class="mt-2 text-sm text-gray-300">U.S. retail availability</p><p class="mt-3 text-xs text-gray-500">CBRE Q3 2026 · 9.6M SF positive net absorption</p></div>
+      <div class="border border-white/10 p-6"><p class="text-3xl font-display font-bold text-gold-500">60%</p><p class="mt-2 text-sm text-gray-300">SE multi-tenant volume from private buyers</p><p class="mt-3 text-xs text-gray-500">Northmarq Q3 2026 · SE avg cap rate 6.92%</p></div>
+    </div>
+    <p class="mt-6 text-sm text-gray-400">Harris Teeter announced ~$253M in Charlotte-area store modernization (Charlotte Business Journal, Dec 7, 2026). <a href="strategy.html" class="text-gold-500 font-semibold">More on strategy →</a></p>
+  </div>
+</section>
 
-    <section class="section-cream py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div data-reveal>
-                <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Footprint</p>
-                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Carolinas Portfolio Map</h2>
-                <p class="mt-4 text-gray-600 leading-relaxed">All current portfolio assets are in the Carolinas — Greater Charlotte (Charlotte, Concord, and Mint Hill) and Columbia, SC. Click a marker to open a property page.</p>
-                <a href="portfolio.html" class="inline-block mt-6 text-gold-600 hover:text-gold-700 font-semibold">Open the Portfolio Explorer →</a>
-            </div>
-            <div class="bg-white border border-gray-100 p-4" data-reveal>
+<section class="section-cream py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8" data-reveal>
+      <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Footprint</p>
+      <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Carolinas Portfolio Map</h2>
+      <p class="mt-4 text-gray-600 max-w-2xl">Interactive map of all portfolio assets across Greater Charlotte and Columbia, SC.</p>
+      <a href="portfolio.html" class="inline-block mt-4 text-gold-600 font-semibold">Open the Portfolio Explorer →</a>
+    </div>
+    <div data-leaflet-map data-asset-prefix="" class="leaflet-map shadow-sm border border-gray-200" role="region" aria-label="Idlewood Carolinas portfolio map"></div>
+  </div>
+</section>
+
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+      <div><p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">News</p><h2 class="font-display text-3xl md:text-4xl font-bold">Latest Milestones</h2></div>
+      <a href="news.html" class="text-gold-600 font-semibold text-sm">All news →</a>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <a href="news/noda-north-davidson-retail.html" class="block border border-gray-100 hover:border-gold-500"><img src="assets/images/news/noda-davidson-rendering.webp" class="h-44 w-full object-cover" loading="lazy" alt=""><div class="p-5"><p class="text-xs text-gray-500">October 2026</p><h3 class="mt-2 font-display text-lg font-semibold">NoDa warehouse adaptive reuse</h3></div></a>
+      <a href="news/south-union-acquisition.html" class="block border border-gray-100 hover:border-gold-500"><img src="assets/images/news/south-union-1.jpg" class="h-44 w-full object-cover" loading="lazy" alt=""><div class="p-5"><p class="text-xs text-gray-500">August 2026</p><h3 class="mt-2 font-display text-lg font-semibold">South Union Shopping Center acquisition</h3></div></a>
+      <a href="news/2710-gervais-redevelopment-complete.html" class="block border border-gray-100 hover:border-gold-500"><img src="assets/images/portfolio/2710-gervais.jpg" class="h-44 w-full object-cover" loading="lazy" alt=""><div class="p-5"><p class="text-xs text-gray-500">2026</p><h3 class="mt-2 font-display text-lg font-semibold">2710 Gervais redevelopment complete</h3></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-20 bg-gray-50">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="font-display text-3xl md:text-4xl font-bold">Connect With Our Team</h2>
+    <p class="mt-4 text-gray-600">211 East Blvd., Charlotte, NC 28203 · <a class="text-gold-600" href="mailto:info@idlewoodcapital.com">info@idlewoodcapital.com</a></p>
+    <form data-contact-form class="mt-8 bg-white border border-gray-100 p-6 sm:p-8" action="/api/contact" method="post">
+      <div class="mb-4"><label class="block text-sm font-medium mb-1" for="inquiryTypeHome">Inquiry Type</label>
+      <select id="inquiryTypeHome" name="inquiryType" class="w-full border border-gray-300 px-3 py-2">
+        <option>General Inquiry</option><option>Investor Inquiry</option><option>Property Acquisition Opportunity</option><option>Tenant / Leasing Inquiry</option><option>Partnership Discussion</option><option>Professional Services</option>
+      </select></div>
+      
                 
-<svg viewBox="0 0 100 100" data-footprint-teaser data-asset-prefix="" class="w-full h-auto" role="img" aria-label="Carolinas portfolio footprint map">
-  <rect width="100" height="100" fill="#f8fafc"/>
-  <path fill="#e5e7eb" stroke="#9ca3af" stroke-width="0.4" d="M18,28 C28,18 48,16 62,22 C70,20 78,24 82,32 L86,48 C80,52 74,58 70,68 C62,78 52,84 40,82 C28,80 20,70 16,58 C12,46 12,36 18,28 Z"/>
-  <path fill="#d1d5db" stroke="#9ca3af" stroke-width="0.35" d="M40,70 C52,72 62,68 70,60 C76,70 72,82 60,88 C48,92 36,86 34,76 C36,74 38,72 40,70 Z"/>
-  <text x="36" y="48" fill="#6b7280" font-size="3.5" font-family="Inter,sans-serif">NC</text>
-  <text x="52" y="80" fill="#6b7280" font-size="3.5" font-family="Inter,sans-serif">SC</text>
-  <text x="8" y="96" fill="#9ca3af" font-size="2.8" font-family="Inter,sans-serif">Illustrative footprint — markers approximate</text>
-</svg>
-
-            </div>
-        </div>
-    </section>
-
-    <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-wrap items-end justify-between gap-4 mb-10" data-reveal>
-                <div>
-                    <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">News &amp; Insights</p>
-                    <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Latest from Idlewood</h2>
-                </div>
-                <div class="flex gap-4 text-sm font-semibold">
-                    <a href="news.html" class="text-gold-600 hover:text-gold-700">News</a>
-                    <a href="insights.html" class="text-gold-600 hover:text-gold-700">Insights</a>
-                </div>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-reveal>
-                <a href="news/noda-north-davidson-retail.html" class="block border border-gray-100 hover:border-gold-500 transition-colors">
-                    <img src="assets/images/news/noda-davidson-rendering.webp" alt="" class="h-44 w-full object-cover" loading="lazy">
-                    <div class="p-5"><p class="text-xs text-gray-500">October 2026 · News</p><h3 class="mt-2 font-display text-lg font-semibold">NoDa warehouse adaptive reuse</h3></div>
-                </a>
-                <a href="news/south-union-acquisition.html" class="block border border-gray-100 hover:border-gold-500 transition-colors">
-                    <img src="assets/images/news/south-union-1.jpg" alt="" class="h-44 w-full object-cover" loading="lazy">
-                    <div class="p-5"><p class="text-xs text-gray-500">August 2026 · News</p><h3 class="mt-2 font-display text-lg font-semibold">South Union Shopping Center acquisition</h3></div>
-                </a>
-                <a href="insights/carolinas-infill-retail-resilience.html" class="block border border-gray-100 hover:border-gold-500 transition-colors">
-                    <div class="h-44 bg-gray-900 flex items-end p-5"><p class="text-gold-500 text-sm font-semibold">Insights</p></div>
-                    <div class="p-5"><p class="text-xs text-gray-500">December 2026 · Market</p><h3 class="mt-2 font-display text-lg font-semibold">Why sub-4% vacancy supports Carolinas infill retail</h3></div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="py-20 bg-gray-50">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8" data-reveal>
-            <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Contact</p>
-            <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Connect With Our Team</h2>
-            <p class="mt-4 text-gray-600">211 East Blvd., Charlotte, NC 28203 · <a class="text-gold-600" href="mailto:info@idlewoodcapital.com">info@idlewoodcapital.com</a></p>
-            <form data-contact-form class="mt-8 bg-white border border-gray-100 p-6 sm:p-8 space-y-0" action="/api/contact" method="post">
-                <div class="mb-4">
-                    <label class="block text-sm font-medium text-gray-700 mb-1" for="inquiryTypeHome">Inquiry Type</label>
-                    <select id="inquiryTypeHome" name="inquiryType" class="w-full border border-gray-300 px-3 py-2">
-                        <option>General Inquiry</option>
-                        <option>Investor Inquiry</option>
-                        <option>Property Acquisition Opportunity</option>
-                        <option>Tenant / Leasing Inquiry</option>
-                        <option>Partnership Discussion</option>
-                        <option>Professional Services</option>
-                    </select>
-                </div>
-                
-                <!-- inquiry via select -->
                 <div class="hp-field" aria-hidden="true">
                     <label>Company website<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label>
                 </div>
@@ -413,10 +334,10 @@
                 <button type="submit" class="mt-5 inline-flex items-center px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold hover:from-gold-600 hover:to-gold-700 transition-all">Submit</button>
                 <p data-form-status class="mt-4 text-sm" role="status"></p>
 
-            </form>
-            <p class="mt-4 text-sm"><a href="contact.html" class="text-gold-600 hover:text-gold-700 font-semibold">Open the full contact hub →</a></p>
-        </div>
-    </section>
+    </form>
+    <p class="mt-4 text-sm"><a href="contact.html" class="text-gold-600 font-semibold">Open the full contact hub →</a></p>
+  </div>
+</section>
 
     <footer class="bg-gray-900 text-white pt-16 pb-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -426,9 +347,8 @@
                     <ul class="space-y-2 text-sm text-gray-300">
                         <li><a class="hover:text-gold-500" href="portfolio.html">Portfolio</a></li>
                         <li><a class="hover:text-gold-500" href="strategy.html">Strategy</a></li>
-                        <li><a class="hover:text-gold-500" href="markets.html">Markets</a></li>
-                        <li><a class="hover:text-gold-500" href="insights.html">Insights</a></li>
                         <li><a class="hover:text-gold-500" href="news.html">News</a></li>
+                        <li><a class="hover:text-gold-500" href="leasing.html">Leasing</a></li>
                     </ul>
                 </div>
                 <div>
@@ -465,5 +385,6 @@
     <script defer src="assets/js/site.js"></script>
     <script defer src="assets/js/compare-slider.js"></script>
     <script defer src="assets/js/portfolio.js"></script>
+    <script defer src="assets/js/map.js"></script>
 </body>
 </html>

@@ -255,6 +255,67 @@ textarea:focus-visible,
   }
 }
 
+/* Leaflet map */
+.leaflet-map {
+  width: 100%;
+  height: 420px;
+  border-radius: 0.5rem;
+  z-index: 1;
+  background: #e5e7eb;
+}
+@media (min-width: 768px) {
+  .leaflet-map {
+    height: 520px;
+  }
+}
+.idlewood-pin {
+  background: transparent !important;
+  border: 0 !important;
+}
+.idlewood-map-popup {
+  font-family: Inter, system-ui, sans-serif;
+  min-width: 160px;
+}
+.idlewood-map-popup strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+.idlewood-map-popup .meta {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin: 0 0 0.5rem;
+}
+.idlewood-map-popup a {
+  color: #b8935a;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+.leaflet-container a {
+  color: #b8935a;
+}
+
+/* Case study PER cards */
+.per-grid {
+  display: grid;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  .per-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.per-card h4 {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #b8935a;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
 /* Soft page atmosphere */
 .page-hero {
   background:
