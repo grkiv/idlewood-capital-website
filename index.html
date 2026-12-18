@@ -3,749 +3,467 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Idlewood Capital - Commercial Real Estate Investment</title>
-    <meta name="description" content="Idlewood Capital is a private commercial real estate investment firm focused on value creation through strategic acquisitions and repositioning in Southeast markets.">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
-    
-    <!-- Tailwind CSS via CDN -->
+    <title>Idlewood Capital | Relationship-Driven Retail Investing in the Carolinas</title>
+    <meta name="description" content="Idlewood Capital owns and manages neighborhood, community, and strip retail across the Carolinas and Southeast.">
+    <link rel="canonical" href="https://www.idlewoodcapital.com/">
+    <meta property="og:title" content="Idlewood Capital | Relationship-Driven Retail Investing in the Carolinas">
+    <meta property="og:description" content="Idlewood Capital owns and manages neighborhood, community, and strip retail across the Carolinas and Southeast.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.idlewoodcapital.com/">
+    <meta property="og:image" content="https://www.idlewoodcapital.com/assets/images/logo.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Idlewood Capital | Relationship-Driven Retail Investing in the Carolinas">
+    <meta name="twitter:description" content="Idlewood Capital owns and manages neighborhood, community, and strip retail across the Carolinas and Southeast.">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Custom Tailwind Config -->
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        gold: {
-                            500: '#c5a572',
-                            600: '#b8935a',
-                            700: '#a17d42'
-                        }
+                        gold: { 500: '#c5a572', 600: '#b8935a', 700: '#a17d42' }
                     },
                     fontFamily: {
                         'display': ['Playfair Display', 'serif'],
                         'sans': ['Inter', 'system-ui', 'sans-serif']
-                    },
-                    animation: {
-                        'fade-up': 'fadeUp 0.5s ease-out',
-                        'fade-in': 'fadeIn 0.5s ease-out'
-                    },
-                    keyframes: {
-                        fadeUp: {
-                            '0%': { opacity: '0', transform: 'translateY(20px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' }
-                        },
-                        fadeIn: {
-                            '0%': { opacity: '0' },
-                            '100%': { opacity: '1' }
-                        }
                     }
                 }
             }
         }
     </script>
-    
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Vercel Analytics -->
+    <link rel="stylesheet" href="assets/css/site.css">
     <script>
         window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
     <script defer src="/_vercel/speed-insights/script.js"></script>
+    
 </head>
-
 <body class="bg-white text-gray-900 font-sans">
-    <!-- Navigation -->
-    <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-b border-gray-200 z-50">
+    <nav class="site-nav fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-b border-gray-200 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <!-- Logo -->
-                <div class="flex items-center">
-                    <a href="#home" class="flex items-center space-x-3">
-                        <img src="assets/images/logo.svg" alt="Idlewood Capital" class="h-12 w-auto">
+                <div class="flex items-center min-w-0">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="assets/images/logo.svg" alt="Idlewood Capital" class="h-10 w-auto sm:h-12">
                         <div class="flex flex-col">
-                            <span class="font-display text-xl font-bold text-gray-900">IDLEWOOD</span>
-                            <span class="text-xs font-semibold tracking-wider text-gold-500">CAPITAL</span>
+                            <span class="font-display text-lg sm:text-xl font-bold text-gray-900">IDLEWOOD</span>
+                            <span class="text-[10px] sm:text-xs font-semibold tracking-wider text-gold-500">CAPITAL</span>
                         </div>
                     </a>
                 </div>
-                
-                <!-- Desktop Navigation -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#home" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Home</a>
-                    <a href="#portfolio" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
-                    <a href="#news" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">News</a>
-                    <a href="#team" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Team</a>
-                    <a href="#contact" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
-                    <a href="investor-portal.html" class="ml-4 px-4 py-2 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:from-gold-600 hover:to-gold-700 transform hover:-translate-y-1 transition-all duration-200 border-2 border-gold-400">Investor Portal</a>
+                <div class="hidden xl:flex items-center gap-5 text-sm">
+                    <a href="portfolio.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
+                    <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
+                    <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
+                    <a href="acquisitions.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Acquisitions</a>
+                    <a href="leasing.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Leasing</a>
+                    <a href="markets.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Markets</a>
+                    <a href="insights.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Insights</a>
+                    <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
+                    <a href="investor-portal.html" class="ml-1 px-3 py-1.5 text-xs font-semibold rounded-full border border-gold-500/40 text-gold-700 hover:bg-gold-500/10 transition-colors">Investor Portal</a>
                 </div>
-                
-                <!-- Mobile menu button -->
-                <button id="mobile-menu-button" class="md:hidden p-2">
+                <button id="mobile-menu-button" class="xl:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
                     <svg class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
                 </button>
             </div>
-            
-            <!-- Mobile Navigation -->
-            <div id="mobile-menu" class="hidden md:hidden pb-4">
-                <div class="flex flex-col space-y-3">
-                    <a href="#home" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Home</a>
-                    <a href="#portfolio" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
-                    <a href="#news" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">News</a>
-                    <a href="#team" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Team</a>
-                    <a href="#contact" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
-                    <a href="investor-portal.html" class="mt-2 px-4 py-2 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold rounded-lg shadow-lg border-2 border-gold-400 text-center">Investor Portal</a>
+            <div id="mobile-menu" class="hidden xl:hidden pb-4">
+                <div class="flex flex-col space-y-3 text-sm">
+                    <a href="portfolio.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Portfolio</a>
+                    <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
+                    <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
+                    <a href="acquisitions.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Acquisitions</a>
+                    <a href="leasing.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Leasing</a>
+                    <a href="markets.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Markets</a>
+                    <a href="insights.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Insights</a>
+                    <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
+                    <a href="investor-portal.html" class="mt-2 px-4 py-2 text-center text-sm font-semibold rounded-full border border-gold-500/40 text-gold-700">Investor Portal</a>
                 </div>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="relative min-h-screen flex items-center justify-center bg-gray-900">
-        <!-- Content -->
-        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-            <!-- Large Logo -->
-            <img src="assets/images/logo.svg" alt="Idlewood Capital" class="mx-auto w-64 h-64 sm:w-80 sm:h-80 mb-8 animate-fade-up filter brightness-0 invert">
-
-            <!-- Tagline -->
-            <h1 class="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white mb-4 animate-fade-up">
-                Commercial Real Estate Investment and Development
-            </h1>
-
-            <!-- Single CTA -->
-            <a href="#portfolio" class="inline-block mt-8 px-8 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-200 animate-fade-up">
-                View Portfolio
-            </a>
-        </div>
-
-        <!-- Scroll indicator -->
-        <div class="absolute bottom-8 left-0 right-0 flex justify-center text-white/70 animate-bounce">
-            <div class="flex flex-col items-center">
-                <span class="text-sm mb-2">Scroll to explore</span>
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-                </svg>
-            </div>
-        </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-display font-bold text-gray-900">Portfolio</h2>
-                <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
-                    Featured commercial real estate investments across Southeast markets
+    <section class="page-hero min-h-[88vh] flex items-center pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-4xl" data-reveal>
+                <img src="assets/images/logo.svg" alt="Idlewood Capital" class="h-16 w-auto mb-8 brightness-0 invert opacity-90">
+                <p class="text-gold-500 text-sm font-semibold tracking-[0.2em] uppercase mb-4">Idlewood Capital</p>
+                <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight">
+                    Relationship-driven retail investing in the Carolinas.
+                </h1>
+                <p class="mt-6 text-lg sm:text-xl text-gray-300 max-w-2xl leading-relaxed">
+                    We own and manage neighborhood, community, and strip retail across the Carolinas and Southeast.
                 </p>
-            </div>
-
-            <!-- Portfolio Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- 2025 North Davidson -->
-                <a href="portfolio/2025-north-davidson.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/news/noda-davidson-rendering.webp" alt="Conceptual rendering of 2025 North Davidson" loading="lazy" width="1825" height="862" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">2025 North Davidson</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">2025 North Davidson</h4>
-                        <p class="text-gray-600 text-sm mb-4">Adaptive reuse of a NoDa warehouse into 8,000 SF of freestanding retail with dedicated surface parking near the LYNX Blue Line.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- South Union Shopping Center -->
-                <a href="portfolio/south-union-shopping-center.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/south-union.jpg" alt="South Union Shopping Center" loading="lazy" width="1200" height="675" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">South Union Shopping Center</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">South Union Shopping Center</h4>
-                        <p class="text-gray-600 text-sm mb-4">Food Lion-anchored neighborhood retail center in Concord undergoing a complete facade renovation.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Concord, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Lawyer's Square -->
-                <a href="portfolio/lawyers-square.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden flex items-center">
-                        <img src="assets/images/portfolio/lawyers-square.jpg" alt="Lawyer's Square" loading="lazy" width="800" height="600" class="w-full h-auto object-contain group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">Lawyer's Square</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">Lawyer's Square</h4>
-                        <p class="text-gray-600 text-sm mb-4">Well-located 54,000 SF neighborhood retail center in Charlotte's Mint Hill submarket.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Mint Hill, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- 8910 South Tryon -->
-                <a href="portfolio/8910-south-tryon.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/8910-south-tryon.jpg" alt="8910 South Tryon" loading="lazy" width="800" height="600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">8910 South Tryon</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">8910 South Tryon</h4>
-                        <p class="text-gray-600 text-sm mb-4">Neighborhood retail center in Charlotte's South Tryon corridor.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Derita Plaza -->
-                <a href="portfolio/derita-plaza.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/derita-plaza.jpg" alt="Derita Plaza" loading="lazy" width="800" height="600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">Derita Plaza</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">Derita Plaza</h4>
-                        <p class="text-gray-600 text-sm mb-4">Retail center in Charlotte's emerging Derita submarket undergoing redevelopment and tenant repositioning.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- 2710 Gervais -->
-                <a href="portfolio/2710-gervais.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/2710-gervais.jpg" alt="2710 Gervais" loading="lazy" width="800" height="600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">2710 Gervais</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">2710 Gervais</h4>
-                        <p class="text-gray-600 text-sm mb-4">Retail redevelopment in one of Columbia's most established corridors.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Columbia, SC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Monroe Road -->
-                <a href="portfolio/monroe-road.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/monroe-road.jpg" alt="Monroe Road" loading="lazy" width="800" height="600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">Monroe Road</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">Monroe Road</h4>
-                        <p class="text-gray-600 text-sm mb-4">Two-phase retail center redevelopment in Charlotte's Oakhurst neighborhood.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- NoDa Tryon Land -->
-                <a href="portfolio/noda-tryon-land.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/noda-tryon-land.jpg" alt="NoDa Tryon Land" loading="lazy" width="800" height="600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">NoDa Tryon Land</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">NoDa Tryon Land</h4>
-                        <p class="text-gray-600 text-sm mb-4">Land assemblage in Charlotte's NoDa arts district along the Lynx Blue Line.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- City Green -->
-                <a href="portfolio/city-green.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/city-green.jpg" alt="City Green" loading="lazy" width="800" height="600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">City Green</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">City Green</h4>
-                        <p class="text-gray-600 text-sm mb-4">Uptown Charlotte retail space near Spectrum Center.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Central Avenue -->
-                <a href="portfolio/central-ave.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/central-ave/card.jpg" alt="Central Avenue" loading="lazy" width="1200" height="900" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">Central Avenue</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-white/20 backdrop-blur rounded-full text-xs">Active</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">Central Avenue</h4>
-                        <p class="text-gray-600 text-sm mb-4">Commercial redevelopment site in Charlotte's Plaza Midwood neighborhood.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-
-                <!-- 2422 Sugar Creek -->
-                <a href="portfolio/2422-sugar-creek.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-80 bg-gray-900 relative overflow-hidden">
-                        <img src="assets/images/portfolio/2422-sugar-creek.jpg" alt="2422 Sugar Creek" loading="lazy" width="800" height="600" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                            <div class="p-6 text-white">
-                                <h4 class="text-xl font-semibold">2422 Sugar Creek</h4>
-                                <span class="inline-block mt-2 px-3 py-1 bg-green-500/20 backdrop-blur rounded-full text-xs">Completed</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">2422 Sugar Creek</h4>
-                        <p class="text-gray-600 text-sm mb-4">Completed commercial property repositioning and exit in Charlotte's Derita submarket.</p>
-                        <div class="flex items-center justify-between gap-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full">Charlotte, NC</span>
-                            <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                                View Property
-                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- News Section -->
-    <section id="news" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-display font-bold text-gray-900">News</h2>
-                <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
-                    Announcements and updates from Idlewood Capital
-                </p>
-            </div>
-
-            <!-- News Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- 2025 N. Davidson (NoDa) -->
-                <a href="news/noda-north-davidson-retail.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-56 overflow-hidden">
-                        <img src="assets/images/news/noda-davidson-rendering.webp" alt="Conceptual rendering of the redeveloped retail building at 2025 North Davidson Street" loading="lazy" width="1825" height="862" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center gap-3 mb-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full font-semibold">Press Release</span>
-                            <span class="text-xs text-gray-500">October 2026</span>
-                        </div>
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">Idlewood Capital Plans Adaptive Reuse of NoDa Warehouse into 8,000 Square Feet of Street-Front Retail</h4>
-                        <p class="text-gray-600 text-sm mb-4">A vacant warehouse on North Davidson Street will become multitenant retail with flexible suites, surface parking, and potential for a rooftop bar or patio.</p>
-                        <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                            Read More
-                            <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </span>
-                    </div>
-                </a>
-
-                <!-- South Union Acquisition -->
-                <a href="news/south-union-acquisition.html" class="block bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow duration-300 group">
-                    <div class="h-56 overflow-hidden">
-                        <img src="assets/images/news/south-union-1.jpg" alt="Rendering of the renovated South Union Shopping Center" loading="lazy" width="938" height="405" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center gap-3 mb-3">
-                            <span class="text-xs px-3 py-1 bg-gold-500/10 text-gold-600 rounded-full font-semibold">Press Release</span>
-                            <span class="text-xs text-gray-500">August 2026</span>
-                        </div>
-                        <h4 class="text-xl font-semibold mb-3 group-hover:text-gold-600 transition-colors">Idlewood Capital and Morgan Company Acquire Food Lion-Anchored Shopping Center in Concord, N.C.</h4>
-                        <p class="text-gray-600 text-sm mb-4">Joint venture acquires South Union Shopping Center and will undertake a complete facade renovation of the grocery-anchored center on Union Street South.</p>
-                        <span class="inline-flex items-center text-gold-600 text-sm font-semibold">
-                            Read More
-                            <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                            </svg>
-                        </span>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Team Section -->
-    <section id="team" class="py-20 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-display font-bold text-gray-900">Founder & Principal</h2>
-            </div>
-            
-            <!-- Team Member -->
-            <div class="max-w-md mx-auto">
-                <div class="text-center">
-                    <div class="relative inline-block mb-6">
-                        <img src="assets/images/team/george-headshot.jpg" alt="George R. Kornegay IV" loading="lazy" width="256" height="256"
-                             class="w-64 h-64 rounded-full object-cover shadow-xl">
-                        <div class="absolute inset-0 rounded-full bg-gradient-to-t from-black/50 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-8">
-                            <a href="https://www.linkedin.com/in/georgekornegay/" target="_blank" 
-                               class="bg-white/90 backdrop-blur p-3 rounded-full hover:bg-white transition-colors">
-                                <svg class="w-5 h-5 text-[#0077b5]" fill="currentColor" viewBox="0 0 24 24">
-                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <h4 class="text-2xl font-semibold mb-1">George R. Kornegay IV</h4>
-                    <p class="text-gold-500 font-medium mb-4">Founder & Managing Principal</p>
-                    <p class="text-gray-600 max-w-sm mx-auto mb-6">
-                        George Kornegay leads Idlewood Capital with extensive experience acquiring, repositioning, 
-                        and managing retail properties across the Southeast, with a focus on disciplined execution 
-                        and investor alignment.
-                    </p>
-                    <a href="https://www.linkedin.com/in/georgekornegay/" target="_blank"
-                       class="inline-block text-[#0077b5] hover:text-[#005f8d] transition-colors" aria-label="LinkedIn">
-                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                        </svg>
-                    </a>
+                <div class="mt-10 flex flex-wrap gap-4">
+                    <a href="portfolio.html" class="inline-flex px-7 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold hover:from-gold-600 hover:to-gold-700 transition-all">View Portfolio</a>
+                    <a href="investors.html" class="inline-flex px-7 py-3 border border-white/30 text-white font-semibold hover:border-gold-500 hover:text-gold-500 transition-all">Partner With Us</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-gradient-to-br from-gray-900 to-gray-800">
+    <section class="section-cream py-16 border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Section Header -->
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-display font-bold text-white">Contact</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
+                <a href="investors.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
+                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Equity</p>
+                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">For Equity Investors</h2>
+                    <p class="mt-3 text-sm text-gray-600">Connect with our team about Idlewood's Carolinas retail platform.</p>
+                </a>
+                <a href="acquisitions.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
+                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Acquisitions</p>
+                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">For Brokers &amp; Sellers</h2>
+                    <p class="mt-3 text-sm text-gray-600">Review our buy box and submit neighborhood retail opportunities.</p>
+                </a>
+                <a href="leasing.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
+                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Leasing</p>
+                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">For Retail Tenants</h2>
+                    <p class="mt-3 text-sm text-gray-600">Explore market-ready suites in Charlotte, Concord, and beyond.</p>
+                </a>
+                <a href="portfolio.html" class="group block p-6 bg-white border border-gray-100 hover:border-gold-500 transition-colors">
+                    <p class="text-xs font-semibold tracking-wider uppercase text-gold-600 mb-2">Portfolio</p>
+                    <h2 class="font-display text-xl font-semibold text-gray-900 group-hover:text-gold-600">Explore Portfolio</h2>
+                    <p class="mt-3 text-sm text-gray-600">Filter active assets, renovations, and completed work across the Carolinas.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-14 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center" data-reveal>
+                <div>
+                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">10</p>
+                    <p class="mt-2 text-sm text-gray-300">Active Properties</p>
+                </div>
+                <div>
+                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">220,000+</p>
+                    <p class="mt-2 text-sm text-gray-300">SF Owned Retail</p>
+                </div>
+                <div>
+                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">2</p>
+                    <p class="mt-2 text-sm text-gray-300">Carolinas Metros</p>
+                </div>
+                <div>
+                    <p class="font-display text-3xl sm:text-4xl font-bold text-gold-500">2016</p>
+                    <p class="mt-2 text-sm text-gray-300">Investing Since</p>
+                </div>
+            </div>
+            <p class="mt-8 text-xs text-gray-500 text-center max-w-3xl mx-auto">Portfolio Snapshot as of Q4 2026 platform materials. Active owned properties include nine retail building assets and one Plaza Midwood redevelopment site. Square footage shown as 220,000+ SF owned retail GLA.</p>
+        </div>
+    </section>
+
+    <section class="section-soft py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12" data-reveal>
+                <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Two Strategies</p>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Value-Add and Redevelopment</h2>
+                <p class="mt-4 text-lg text-gray-600">One asset class — multi-tenant neighborhood, community, and strip retail — executed through two complementary approaches.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8" data-reveal>
+                <div class="border-t-4 border-gold-500 bg-white p-8 shadow-sm">
+                    <h3 class="font-display text-2xl font-semibold text-gray-900">Value-Add</h3>
+                    <p class="mt-4 text-gray-700 leading-relaxed">Buy at a disciplined basis with stable in-place cash flow, then pursue mark-to-market leasing and operational upside through thoughtful repositioning.</p>
+                    <p class="mt-4 text-sm text-gray-500">Proof points: <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/monroe-road.html">Monroe Road</a>, <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/lawyers-square.html">Lawyer's Square</a>, and <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/8910-south-tryon.html">8910 South Tryon</a>.</p>
+                </div>
+                <div class="border-t-4 border-gray-900 bg-white p-8 shadow-sm">
+                    <h3 class="font-display text-2xl font-semibold text-gray-900">Redevelopment / Adaptive Reuse</h3>
+                    <p class="mt-4 text-gray-700 leading-relaxed">Redevelop and reposition existing properties — including adaptive reuse that converts buildings to retail — for stronger neighborhood centers.</p>
+                    <p class="mt-4 text-sm text-gray-500">Proof points: <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/south-union-shopping-center.html">South Union</a>, <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/2025-north-davidson.html">2025 North Davidson</a>, and <a class="text-gold-600 hover:text-gold-700 font-medium" href="portfolio/2710-gervais.html">2710 Gervais</a>.</p>
+                </div>
+            </div>
+            <p class="mt-8"><a href="strategy.html" class="text-gold-600 hover:text-gold-700 font-semibold">Read the investment playbook →</a></p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50" data-compare-showcase>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-10" data-reveal>
+                <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Transformations</p>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Before / After Showcase</h2>
+                <p class="mt-4 text-lg text-gray-600">Drag the slider to compare renovations and conceptual visions across the portfolio.</p>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Transformation properties">
+                <button type="button" data-compare-tab="gervais" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-gray-900 text-white">2710 Gervais</button>
+                <button type="button" data-compare-tab="monroe" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Monroe Road</button>
+                <button type="button" data-compare-tab="sugar" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-white text-gray-700">2422 Sugar Creek</button>
+                <button type="button" data-compare-tab="union" class="px-4 py-2 text-sm font-semibold border border-gray-200 bg-white text-gray-700">South Union</button>
             </div>
             
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <!-- Contact Info -->
-                <div>
-                    <p class="text-gray-300 text-lg mb-8">
-                        For inquiries regarding our commercial real estate investments, 
-                        please reach out using the contact form or information below.
-                    </p>
-                    
-                    <div class="space-y-6">
-                        <div class="flex items-center gap-4">
-                            <div class="w-12 h-12 bg-gold-500 rounded-lg flex items-center justify-center flex-shrink-0">
-                                <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                </svg>
-                            </div>
-                            <div>
-                                <h5 class="text-white font-semibold">Office</h5>
-                                <p class="text-gray-400">211 East Blvd.<br>Charlotte, NC 28203</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex items-center gap-4">
-                            <div class="w-12 h-12 bg-gold-500 rounded-lg flex items-center justify-center flex-shrink-0">
-                                <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                                </svg>
-                            </div>
-                            <div>
-                                <h5 class="text-white font-semibold">Email</h5>
-                                <p class="text-gray-400">info@idlewoodcapital.com</p>
-                            </div>
-                        </div>
+            <div data-compare-panel="gervais" class="hidden">
+                <p class="text-sm font-semibold text-gray-700 mb-3">2710 Gervais Street — Columbia, SC</p>
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="2710 Gervais Street — Columbia, SC">
+                    <img src="assets/images/portfolio/2710-gervais/after.jpg" alt="Renovated facade" width="1600" height="900">
+                    <div class="compare-after">
+                        <img src="assets/images/portfolio/2710-gervais/before.jpg" alt="Pre-renovation facade" width="1600" height="900">
                     </div>
+                    <div class="compare-handle" aria-hidden="true"></div>
+                    <span class="compare-label compare-label--before">Before</span>
+                    <span class="compare-label compare-label--after">After</span>
                 </div>
                 
-                <!-- Contact Form -->
-                <div class="bg-white/5 backdrop-blur-lg rounded-xl p-8 border border-white/10">
-                    <form id="contact-form" class="space-y-6">
-                        <div>
-                            <input type="text" name="name" id="name" placeholder="Full Name" required
-                                   class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20">
-                        </div>
-                        <div>
-                            <input type="email" name="email" id="email" placeholder="Email Address" required
-                                   class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20">
-                        </div>
-                        <div>
-                            <input type="tel" name="phone" id="phone" placeholder="Phone Number"
-                                   class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20">
-                        </div>
-                        <div>
-                            <select name="inquiryType" id="inquiryType" required class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20">
-                                <option value="" class="bg-gray-800">Subject</option>
-                                <option value="investor" class="bg-gray-800">Investor Inquiry</option>
-                                <option value="acquisition" class="bg-gray-800">Property Acquisition Opportunity</option>
-                                <option value="tenant" class="bg-gray-800">Tenant / Leasing Inquiry</option>
-                                <option value="partnership" class="bg-gray-800">Partnership Discussion</option>
-                                <option value="professional" class="bg-gray-800">Professional Services</option>
-                                <option value="general" class="bg-gray-800">General Inquiry</option>
-                            </select>
-                        </div>
-                        <div>
-                            <textarea name="message" id="message" placeholder="Message" rows="4" required
-                                      class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 resize-none"></textarea>
-                        </div>
-                        <button type="submit" id="submit-button"
-                                class="w-full px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none">
-                            <span id="button-text">Send Message</span>
-                            <span id="button-spinner" class="hidden">
-                                <svg class="inline-block w-5 h-5 mr-2 animate-spin" fill="none" viewBox="0 0 24 24">
-                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-                                </svg>
-                                Sending...
-                            </span>
-                        </button>
-                    </form>
+            </div>
+            
+            <div data-compare-panel="monroe" class="hidden">
+                <p class="text-sm font-semibold text-gray-700 mb-3">Monroe Road — Charlotte, NC</p>
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="Monroe Road — Charlotte, NC">
+                    <img src="assets/images/portfolio/monroe-road/monroe-road-after.jpg" alt="After redevelopment" width="1600" height="900">
+                    <div class="compare-after">
+                        <img src="assets/images/portfolio/monroe-road/monroe-road-before.jpg" alt="Before redevelopment" width="1600" height="900">
+                    </div>
+                    <div class="compare-handle" aria-hidden="true"></div>
+                    <span class="compare-label compare-label--before">Before</span>
+                    <span class="compare-label compare-label--after">After</span>
                 </div>
+                
+            </div>
+            
+            <div data-compare-panel="sugar" class="hidden">
+                <p class="text-sm font-semibold text-gray-700 mb-3">2422 W Sugar Creek — Completed</p>
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="2422 W Sugar Creek — Completed">
+                    <img src="assets/images/portfolio/2422-sugar-creek/2422-sugar-creek-after.jpg" alt="After conversion" width="1600" height="900">
+                    <div class="compare-after">
+                        <img src="assets/images/portfolio/2422-sugar-creek/2422-sugar-creek-before.jpg" alt="Before conversion" width="1600" height="900">
+                    </div>
+                    <div class="compare-handle" aria-hidden="true"></div>
+                    <span class="compare-label compare-label--before">Before</span>
+                    <span class="compare-label compare-label--after">After</span>
+                </div>
+                
+            </div>
+            
+            <div data-compare-panel="union" class="hidden">
+                <p class="text-sm font-semibold text-gray-700 mb-3">South Union Shopping Center — Concord, NC</p>
+                <div class="compare-slider aspect-[16/9] max-h-[520px]" aria-label="South Union Shopping Center — Concord, NC">
+                    <img src="assets/images/news/south-union-1.jpg" alt="Conceptual rendering" width="1600" height="900">
+                    <div class="compare-after">
+                        <img src="assets/images/portfolio/south-union-shopping-center/south-union-today-aerial.jpg" alt="Today aerial" width="1600" height="900">
+                    </div>
+                    <div class="compare-handle" aria-hidden="true"></div>
+                    <span class="compare-label compare-label--before">Today</span>
+                    <span class="compare-label compare-label--after">Vision</span>
+                </div>
+                <p class="mt-3 text-sm text-gray-500 text-center">Conceptual rendering of the planned facade renovation.</p>
+            </div>
+            <p class="mt-6 text-xs text-gray-500">Track record includes investments made by George Kornegay through Kornegay Capital (2016–2024), prior to Idlewood's formation.</p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-10" data-reveal>
+                <div>
+                    <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Featured Portfolio</p>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Recent Carolinas Assets</h2>
+                </div>
+                <a href="portfolio.html" class="text-gold-600 hover:text-gold-700 font-semibold">Explore all properties →</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
+                <a href="portfolio/2025-north-davidson.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
+                    <img src="assets/images/news/noda-davidson-rendering.webp" alt="2025 North Davidson" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Charlotte · NoDa</p><h3 class="mt-1 font-display text-lg font-semibold">2025 North Davidson</h3><p class="mt-2 text-xs text-gray-500">Under Renovation</p></div>
+                </a>
+                <a href="portfolio/south-union-shopping-center.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
+                    <img src="assets/images/portfolio/south-union.jpg" alt="South Union Shopping Center" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Concord</p><h3 class="mt-1 font-display text-lg font-semibold">South Union Shopping Center</h3><p class="mt-2 text-xs text-gray-500">Under Renovation</p></div>
+                </a>
+                <a href="portfolio/lawyers-square.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
+                    <img src="assets/images/portfolio/lawyers-square.jpg" alt="Lawyer's Square" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Mint Hill</p><h3 class="mt-1 font-display text-lg font-semibold">Lawyer's Square</h3><p class="mt-2 text-xs text-gray-500">Active · 100% Occupied</p></div>
+                </a>
+                <a href="portfolio/2710-gervais.html" class="group block border border-gray-100 overflow-hidden hover:border-gold-500 transition-colors">
+                    <img src="assets/images/portfolio/2710-gervais.jpg" alt="2710 Gervais" class="h-48 w-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                    <div class="p-5"><p class="text-xs text-gold-600 font-semibold">Columbia, SC</p><h3 class="mt-1 font-display text-lg font-semibold">2710 Gervais Street</h3><p class="mt-2 text-xs text-gray-500">Active · 100% Leased</p></div>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-8">
+    <section class="py-16 bg-gray-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <!-- Logo and Brand -->
-            <div class="flex items-center justify-center gap-3 mb-6">
-                <img src="assets/images/logo.svg" alt="Idlewood Capital" class="h-10 w-auto filter brightness-0 invert">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-8" data-reveal>
                 <div>
-                    <div class="font-display text-xl font-bold">IDLEWOOD</div>
-                    <div class="text-xs font-semibold tracking-wider text-gold-500">CAPITAL</div>
+                    <p class="text-gold-500 text-sm font-semibold tracking-wider uppercase mb-2">Market Context</p>
+                    <h2 class="font-display text-3xl font-bold">Carolinas Market Snapshot · Q3 2026</h2>
+                </div>
+                <a href="markets.html" class="text-gold-500 hover:text-gold-600 text-sm font-semibold">Markets guide →</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-reveal>
+                <div class="border border-white/10 p-6">
+                    <p class="text-3xl font-display font-bold text-gold-500">3.3%</p>
+                    <p class="mt-2 text-sm text-gray-300">Charlotte MSA retail vacancy</p>
+                    <p class="mt-3 text-xs text-gray-500">Matthews · Q3 2026 · avg asking rent $27.18/SF · avg cap rate 6.87%</p>
+                </div>
+                <div class="border border-white/10 p-6">
+                    <p class="text-3xl font-display font-bold text-gold-500">4.8%</p>
+                    <p class="mt-2 text-sm text-gray-300">U.S. retail availability</p>
+                    <p class="mt-3 text-xs text-gray-500">CBRE · Q3 2026 · 9.6M SF positive net absorption</p>
+                </div>
+                <div class="border border-white/10 p-6">
+                    <p class="text-3xl font-display font-bold text-gold-500">60%</p>
+                    <p class="mt-2 text-sm text-gray-300">Southeast multi-tenant volume from private buyers</p>
+                    <p class="mt-3 text-xs text-gray-500">Northmarq · Q3 2026 · vs. 8% for REITs</p>
                 </div>
             </div>
+            <p class="mt-6 text-xs text-gray-500">Sources linked on our <a class="text-gold-500 hover:underline" href="insights.html">Insights</a> pages. Market statistics are third-party context only and are not Idlewood asset metrics.</p>
+        </div>
+    </section>
 
-            <!-- Bottom Bar -->
-            <div class="border-t border-gray-800 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-gray-400 text-sm">© 2026 Idlewood Capital. All rights reserved.</p>
-                <div class="flex gap-6 text-sm">
-                    <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors">Privacy Policy</a>
-                    <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors">Terms of Service</a>
+    <section class="section-cream py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div data-reveal>
+                <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Footprint</p>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Carolinas Portfolio Map</h2>
+                <p class="mt-4 text-gray-600 leading-relaxed">All current portfolio assets are in the Carolinas — Greater Charlotte (Charlotte, Concord, and Mint Hill) and Columbia, SC. Click a marker to open a property page.</p>
+                <a href="portfolio.html" class="inline-block mt-6 text-gold-600 hover:text-gold-700 font-semibold">Open the Portfolio Explorer →</a>
+            </div>
+            <div class="bg-white border border-gray-100 p-4" data-reveal>
+                
+<svg viewBox="0 0 100 100" data-footprint-teaser data-asset-prefix="" class="w-full h-auto" role="img" aria-label="Carolinas portfolio footprint map">
+  <rect width="100" height="100" fill="#f8fafc"/>
+  <path fill="#e5e7eb" stroke="#9ca3af" stroke-width="0.4" d="M18,28 C28,18 48,16 62,22 C70,20 78,24 82,32 L86,48 C80,52 74,58 70,68 C62,78 52,84 40,82 C28,80 20,70 16,58 C12,46 12,36 18,28 Z"/>
+  <path fill="#d1d5db" stroke="#9ca3af" stroke-width="0.35" d="M40,70 C52,72 62,68 70,60 C76,70 72,82 60,88 C48,92 36,86 34,76 C36,74 38,72 40,70 Z"/>
+  <text x="36" y="48" fill="#6b7280" font-size="3.5" font-family="Inter,sans-serif">NC</text>
+  <text x="52" y="80" fill="#6b7280" font-size="3.5" font-family="Inter,sans-serif">SC</text>
+  <text x="8" y="96" fill="#9ca3af" font-size="2.8" font-family="Inter,sans-serif">Illustrative footprint — markers approximate</text>
+</svg>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-10" data-reveal>
+                <div>
+                    <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">News &amp; Insights</p>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Latest from Idlewood</h2>
                 </div>
+                <div class="flex gap-4 text-sm font-semibold">
+                    <a href="news.html" class="text-gold-600 hover:text-gold-700">News</a>
+                    <a href="insights.html" class="text-gold-600 hover:text-gold-700">Insights</a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-reveal>
+                <a href="news/noda-north-davidson-retail.html" class="block border border-gray-100 hover:border-gold-500 transition-colors">
+                    <img src="assets/images/news/noda-davidson-rendering.webp" alt="" class="h-44 w-full object-cover" loading="lazy">
+                    <div class="p-5"><p class="text-xs text-gray-500">October 2026 · News</p><h3 class="mt-2 font-display text-lg font-semibold">NoDa warehouse adaptive reuse</h3></div>
+                </a>
+                <a href="news/south-union-acquisition.html" class="block border border-gray-100 hover:border-gold-500 transition-colors">
+                    <img src="assets/images/news/south-union-1.jpg" alt="" class="h-44 w-full object-cover" loading="lazy">
+                    <div class="p-5"><p class="text-xs text-gray-500">August 2026 · News</p><h3 class="mt-2 font-display text-lg font-semibold">South Union Shopping Center acquisition</h3></div>
+                </a>
+                <a href="insights/carolinas-infill-retail-resilience.html" class="block border border-gray-100 hover:border-gold-500 transition-colors">
+                    <div class="h-44 bg-gray-900 flex items-end p-5"><p class="text-gold-500 text-sm font-semibold">Insights</p></div>
+                    <div class="p-5"><p class="text-xs text-gray-500">December 2026 · Market</p><h3 class="mt-2 font-display text-lg font-semibold">Why sub-4% vacancy supports Carolinas infill retail</h3></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8" data-reveal>
+            <p class="text-gold-600 text-sm font-semibold tracking-wider uppercase mb-3">Contact</p>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900">Connect With Our Team</h2>
+            <p class="mt-4 text-gray-600">211 East Blvd., Charlotte, NC 28203 · <a class="text-gold-600" href="mailto:info@idlewoodcapital.com">info@idlewoodcapital.com</a></p>
+            <form data-contact-form class="mt-8 bg-white border border-gray-100 p-6 sm:p-8 space-y-0" action="/api/contact" method="post">
+                <div class="mb-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-1" for="inquiryTypeHome">Inquiry Type</label>
+                    <select id="inquiryTypeHome" name="inquiryType" class="w-full border border-gray-300 px-3 py-2">
+                        <option>General Inquiry</option>
+                        <option>Investor Inquiry</option>
+                        <option>Property Acquisition Opportunity</option>
+                        <option>Tenant / Leasing Inquiry</option>
+                        <option>Partnership Discussion</option>
+                        <option>Professional Services</option>
+                    </select>
+                </div>
+                
+                <!-- inquiry via select -->
+                <div class="hp-field" aria-hidden="true">
+                    <label>Company website<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1" for="name">Name *</label>
+                        <input id="name" name="name" required class="w-full border border-gray-300 px-3 py-2 focus:border-gold-500 focus:ring-1 focus:ring-gold-500" type="text">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1" for="email">Email *</label>
+                        <input id="email" name="email" required class="w-full border border-gray-300 px-3 py-2 focus:border-gold-500 focus:ring-1 focus:ring-gold-500" type="email">
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-1" for="phone">Phone</label>
+                    <input id="phone" name="phone" class="w-full border border-gray-300 px-3 py-2 focus:border-gold-500 focus:ring-1 focus:ring-gold-500" type="tel">
+                </div>
+                
+                <div class="mt-4">
+                    <label class="block text-sm font-medium text-gray-700 mb-1" for="message">Message *</label>
+                    <textarea id="message" name="message" required rows="5" class="w-full border border-gray-300 px-3 py-2 focus:border-gold-500 focus:ring-1 focus:ring-gold-500"></textarea>
+                </div>
+                <p class="mt-4 text-xs text-gray-500 leading-relaxed">Submitting this form is for general inquiry only and does not create an advisory, fiduciary, or investor relationship, or constitute an offer or commitment to invest.</p>
+                <button type="submit" class="mt-5 inline-flex items-center px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold hover:from-gold-600 hover:to-gold-700 transition-all">Submit</button>
+                <p data-form-status class="mt-4 text-sm" role="status"></p>
+
+            </form>
+            <p class="mt-4 text-sm"><a href="contact.html" class="text-gold-600 hover:text-gold-700 font-semibold">Open the full contact hub →</a></p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Explore</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a class="hover:text-gold-500" href="portfolio.html">Portfolio</a></li>
+                        <li><a class="hover:text-gold-500" href="strategy.html">Strategy</a></li>
+                        <li><a class="hover:text-gold-500" href="markets.html">Markets</a></li>
+                        <li><a class="hover:text-gold-500" href="insights.html">Insights</a></li>
+                        <li><a class="hover:text-gold-500" href="news.html">News</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Partner With Us</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a class="hover:text-gold-500" href="investors.html">Equity Investors</a></li>
+                        <li><a class="hover:text-gold-500" href="acquisitions.html">Brokers &amp; Sellers</a></li>
+                        <li><a class="hover:text-gold-500" href="leasing.html">Retail Tenants</a></li>
+                        <li><a class="hover:text-gold-500" href="investor-portal.html">Investor Portal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Company</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a class="hover:text-gold-500" href="about.html">About</a></li>
+                        <li><a class="hover:text-gold-500" href="contact.html">Contact</a></li>
+                        <li><a class="hover:text-gold-500" href="legal/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a class="hover:text-gold-500" href="legal/terms-of-use.html">Terms of Use</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Contact</p>
+                    <p class="text-sm text-gray-300 leading-relaxed">211 East Blvd.<br>Charlotte, NC 28203</p>
+                    <p class="mt-3 text-sm"><a class="text-gold-500 hover:text-gold-600" href="mailto:info@idlewoodcapital.com">info@idlewoodcapital.com</a></p>
+                    <p class="mt-3 text-sm"><a class="text-gray-300 hover:text-gold-500" href="https://www.linkedin.com/company/idlewood-capital" rel="noopener noreferrer" target="_blank">LinkedIn</a></p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 space-y-4">
+                <p class="text-xs text-gray-400 leading-relaxed max-w-5xl">For informational purposes only. Nothing on this website is an offer to sell, or a solicitation of an offer to buy, any security, investment, or interest in any property, nor is it investment, legal, or tax advice. Past performance does not guarantee future results.</p>
+                <p class="text-sm text-gray-500">&copy; <span data-year>2026</span> [TO CONFIRM: Idlewood Capital, LLC]. All rights reserved.</p>
             </div>
         </div>
     </footer>
-
-    <!-- Simple JavaScript for mobile menu -->
-    <script>
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        
-        // Close mobile menu when clicking on a link
-        const mobileLinks = mobileMenu.querySelectorAll('a');
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-        
-        // Form submission handler
-        const contactForm = document.getElementById('contact-form');
-        const submitButton = document.getElementById('submit-button');
-        const buttonText = document.getElementById('button-text');
-        const buttonSpinner = document.getElementById('button-spinner');
-        
-        if (contactForm) {
-            contactForm.addEventListener('submit', async (e) => {
-                e.preventDefault();
-                
-                // Disable submit button and show spinner
-                submitButton.disabled = true;
-                buttonText.classList.add('hidden');
-                buttonSpinner.classList.remove('hidden');
-                
-                // Get form data
-                const formData = {
-                    name: document.getElementById('name').value,
-                    email: document.getElementById('email').value,
-                    phone: document.getElementById('phone').value,
-                    inquiryType: document.getElementById('inquiryType').value,
-                    message: document.getElementById('message').value
-                };
-                
-                try {
-                    const response = await fetch('/api/contact', {
-                        method: 'POST',
-                        headers: {
-                            'Content-Type': 'application/json',
-                        },
-                        body: JSON.stringify(formData)
-                    });
-                    
-                    const result = await response.json();
-                    
-                    if (response.ok && result.success) {
-                        // Success - show success message
-                        buttonSpinner.classList.add('hidden');
-                        buttonText.textContent = 'Message Sent!';
-                        buttonText.classList.remove('hidden');
-                        submitButton.classList.remove('from-gold-500', 'to-gold-600');
-                        submitButton.classList.add('from-green-500', 'to-green-600');
-                        
-                        // Reset form
-                        contactForm.reset();
-                        
-                        // Reset button after 3 seconds
-                        setTimeout(() => {
-                            submitButton.disabled = false;
-                            buttonText.textContent = 'Send Message';
-                            submitButton.classList.remove('from-green-500', 'to-green-600');
-                            submitButton.classList.add('from-gold-500', 'to-gold-600');
-                        }, 3000);
-                        
-                    } else {
-                        throw new Error(result.error || 'Failed to send message');
-                    }
-                    
-                } catch (error) {
-                    // Error - show error message
-                    console.error('Form submission error:', error);
-                    buttonSpinner.classList.add('hidden');
-                    buttonText.textContent = 'Error - Please Try Again';
-                    buttonText.classList.remove('hidden');
-                    submitButton.classList.remove('from-gold-500', 'to-gold-600');
-                    submitButton.classList.add('from-red-500', 'to-red-600');
-                    
-                    // Reset button after 3 seconds
-                    setTimeout(() => {
-                        submitButton.disabled = false;
-                        buttonText.textContent = 'Send Message';
-                        submitButton.classList.remove('from-red-500', 'to-red-600');
-                        submitButton.classList.add('from-gold-500', 'to-gold-600');
-                    }, 3000);
-                }
-            });
-        }
-    </script>
+    <script defer src="assets/js/site.js"></script>
+    <script defer src="assets/js/compare-slider.js"></script>
+    <script defer src="assets/js/portfolio.js"></script>
 </body>
 </html>
