@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /backup/
+
+Sitemap: https://www.idlewoodcapital.com/sitemap.xml

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Explorer | Idlewood Capital</title>
+    <meta name="description" content="Explore Idlewood Capital's Carolinas retail portfolio with filters, search, and an interactive map.">
+    <link rel="canonical" href="https://www.idlewoodcapital.com/portfolio.html">
+    <meta property="og:title" content="Portfolio Explorer | Idlewood Capital">
+    <meta property="og:description" content="Explore Idlewood Capital's Carolinas retail portfolio with filters, search, and an interactive map.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.idlewoodcapital.com/portfolio.html">
+    <meta property="og:image" content="https://www.idlewoodcapital.com/assets/images/logo.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Portfolio Explorer | Idlewood Capital">
+    <meta name="twitter:description" content="Explore Idlewood Capital's Carolinas retail portfolio with filters, search, and an interactive map.">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { 500: '#c5a572', 600: '#b8935a', 700: '#a17d42' }
+                    },
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+</head>
+<body class="bg-white text-gray-900 font-sans">
+<nav class="site-nav fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-lg border-b border-gray-200 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center min-w-0">
+                    <a href="index.html" class="flex items-center space-x-3">
+                        <img src="assets/images/logo.svg" alt="Idlewood Capital" class="h-10 w-auto sm:h-12">
+                        <div class="flex flex-col">
+                            <span class="font-display text-lg sm:text-xl font-bold text-gray-900">IDLEWOOD</span>
+                            <span class="text-[10px] sm:text-xs font-semibold tracking-wider text-gold-500">CAPITAL</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hidden lg:flex items-center gap-5 text-sm">
+                    <a href="portfolio.html" class="text-gold-500 font-medium">Portfolio</a>
+                    <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
+                    <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
+                    <a href="acquisitions.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Acquisitions</a>
+                    <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
+                    <a href="investor-portal.html" class="ml-1 px-3 py-1.5 text-xs font-semibold rounded-full border border-gold-500/40 text-gold-700 hover:bg-gold-500/10 transition-colors">Investor Portal</a>
+                </div>
+                <button id="mobile-menu-button" class="lg:hidden p-2" aria-label="Toggle menu" aria-expanded="false">
+                    <svg class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden lg:hidden pb-4">
+                <div class="flex flex-col space-y-3 text-sm">
+                    <a href="portfolio.html" class="text-gold-500 font-medium">Portfolio</a>
+                    <a href="strategy.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Strategy</a>
+                    <a href="investors.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Investors</a>
+                    <a href="acquisitions.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Acquisitions</a>
+                    <a href="about.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-gold-500 font-medium transition-colors">Contact</a>
+                    <a href="investor-portal.html" class="mt-2 px-4 py-2 text-center text-sm font-semibold rounded-full border border-gold-500/40 text-gold-700">Investor Portal</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero pt-32 pb-16 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-reveal>
+            <p class="text-gold-500 text-sm font-semibold tracking-wider uppercase mb-3">Portfolio</p>
+            <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold max-w-4xl">Carolinas Retail Portfolio</h1>
+            <p class="mt-5 text-lg text-gray-300 max-w-3xl">Filter by status, strategy, and market — or explore the interactive map.</p>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white" data-portfolio-explorer data-asset-prefix="">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-gray-500 self-center mr-2">Status</span>
+                <button type="button" data-filter-status="all" class="px-3 py-1.5 text-sm font-semibold border border-gray-900 bg-gray-900 text-white">All</button>
+                <button type="button" data-filter-status="active" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Active / Stabilized</button>
+                <button type="button" data-filter-status="reno" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Under Renovation / Lease-Up</button>
+                <button type="button" data-filter-status="completed" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Completed</button>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-4">
+                <span class="text-xs font-semibold uppercase tracking-wider text-gray-500 self-center mr-2">Strategy</span>
+                <button type="button" data-filter-strategy="all" class="px-3 py-1.5 text-sm font-semibold border border-gray-900 bg-gray-900 text-white">All</button>
+                <button type="button" data-filter-strategy="Value-Add" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Value-Add</button>
+                <button type="button" data-filter-strategy="Redevelopment" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Redevelopment</button>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+                <span class="text-xs font-semibold uppercase tracking-wider text-gray-500 self-center mr-2">Market</span>
+                <button type="button" data-filter-market="all" class="px-3 py-1.5 text-sm font-semibold border border-gray-900 bg-gray-900 text-white">All</button>
+                <button type="button" data-filter-market="Charlotte" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Charlotte</button>
+                <button type="button" data-filter-market="Concord" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Concord</button>
+                <button type="button" data-filter-market="Mint Hill" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Mint Hill</button>
+                <button type="button" data-filter-market="Columbia, SC" class="px-3 py-1.5 text-sm font-semibold border border-gray-200 bg-white text-gray-700">Columbia, SC</button>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 mb-8">
+                <input data-portfolio-search type="search" placeholder="Search by name, market, or submarket" class="flex-1 min-w-[220px] border border-gray-300 px-3 py-2 text-sm" aria-label="Search portfolio">
+                <div class="flex gap-2">
+                    <button type="button" data-view="grid" class="px-3 py-2 text-sm font-semibold bg-gray-900 text-white">Grid</button>
+                    <button type="button" data-view="table" class="px-3 py-2 text-sm font-semibold bg-white text-gray-700 border border-gray-200">Table</button>
+                </div>
+                <p class="text-sm text-gray-500"><span data-portfolio-count>11</span> properties</p>
+                <a href="leasing.html" class="text-sm text-gold-600 font-semibold ml-auto">Retail leasing →</a>
+            </div>
+            <div class="mb-10">
+                <div data-leaflet-map data-asset-prefix="" class="leaflet-map border border-gray-200" role="region" aria-label="Interactive Carolinas portfolio map"></div>
+            </div>
+            <div data-portfolio-grid class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+            <div data-portfolio-table class="hidden overflow-x-auto mt-6">
+                <table class="min-w-full text-left">
+                    <thead class="text-xs uppercase tracking-wider text-gray-500 border-b"><tr>
+                        <th class="py-3 pr-4">Property</th><th class="py-3 pr-4">Market</th><th class="py-3 pr-4">Strategy</th><th class="py-3 pr-4">Size</th><th class="py-3">Status</th>
+                    </tr></thead>
+                    <tbody data-portfolio-table-body></tbody>
+                </table>
+            </div>
+            <p data-portfolio-empty class="hidden text-gray-500 text-sm mt-6">No properties match these filters.</p>
+            <p class="text-xs text-gray-500 max-w-3xl mt-10">Track record includes investments made by George Kornegay through Kornegay Capital (2016–2024), prior to Idlewood's formation.</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Explore</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a class="hover:text-gold-500" href="portfolio.html">Portfolio</a></li>
+                        <li><a class="hover:text-gold-500" href="strategy.html">Strategy</a></li>
+                        <li><a class="hover:text-gold-500" href="news.html">News</a></li>
+                        <li><a class="hover:text-gold-500" href="leasing.html">Leasing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Partner With Us</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a class="hover:text-gold-500" href="investors.html">Equity Investors</a></li>
+                        <li><a class="hover:text-gold-500" href="acquisitions.html">Brokers &amp; Sellers</a></li>
+                        <li><a class="hover:text-gold-500" href="leasing.html">Retail Tenants</a></li>
+                        <li><a class="hover:text-gold-500" href="investor-portal.html">Investor Portal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Company</p>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li><a class="hover:text-gold-500" href="about.html">About</a></li>
+                        <li><a class="hover:text-gold-500" href="contact.html">Contact</a></li>
+                        <li><a class="hover:text-gold-500" href="legal/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a class="hover:text-gold-500" href="legal/terms-of-use.html">Terms of Use</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="font-display text-lg font-semibold mb-4">Contact</p>
+                    <p class="text-sm text-gray-300 leading-relaxed">211 East Blvd.<br>Charlotte, NC 28203</p>
+                    <p class="mt-3 text-sm"><a class="text-gold-500 hover:text-gold-600" href="mailto:info@idlewoodcapital.com">info@idlewoodcapital.com</a></p>
+                    <p class="mt-3 text-sm"><a class="text-gray-300 hover:text-gold-500" href="https://www.linkedin.com/company/idlewood-capital" rel="noopener noreferrer" target="_blank">LinkedIn</a></p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 space-y-4">
+                <p class="text-xs text-gray-400 leading-relaxed max-w-5xl">For informational purposes only. Nothing on this website is an offer to sell, or a solicitation of an offer to buy, any security, investment, or interest in any property, nor is it investment, legal, or tax advice. Past performance does not guarantee future results.</p>
+                <p class="text-sm text-gray-500">&copy; <span data-year>2026</span> [TO CONFIRM: Idlewood Capital, LLC]. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script defer src="assets/js/site.js"></script>
+    <script defer src="assets/js/portfolio.js"></script>
+    <script defer src="assets/js/map.js"></script>
+</body>
+</html>
